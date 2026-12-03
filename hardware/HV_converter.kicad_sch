@@ -286,6 +286,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Polarized_US"
 			(pin_numbers
 				(hide yes)
@@ -2245,46 +2400,6 @@
 		)
 		(uuid "05e57666-6269-4a6f-9b1e-c4556396345e")
 	)
-	(text "low impedence, good temp chars"
-		(exclude_from_sim no)
-		(at 51.054 70.866 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "09988acb-0f79-4ed6-a560-668be16ba284")
-	)
-	(text "25V rated"
-		(exclude_from_sim no)
-		(at 148.082 52.578 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "186b5e7c-bbf5-48c7-b3f6-d4b405a7b2fa")
-	)
-	(text "1. Use low impedance solid capacitor with excellent temperature characteristics.\n　　 (Nippon Chemi-Con PSG Series or equivalent)\n"
-		(exclude_from_sim no)
-		(at 66.548 86.106 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "216b8b0b-fb37-4cd0-97c2-3679e596aee9")
-	)
-	(text "connect close to respective terminals"
-		(exclude_from_sim no)
-		(at 128.016 64.516 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "331d74cc-63ea-496e-b642-abfe33367110")
-	)
 	(text "led off -> transistor off, \nCNT not pulled to -VIN, \ninternal pullup pulls CNT \nhigh -> converter off"
 		(exclude_from_sim no)
 		(at 137.922 157.48 0)
@@ -2304,6 +2419,16 @@
 			)
 		)
 		(uuid "458f30fc-3e1e-49bb-8e1a-1ab404ae39dd")
+	)
+	(text "If the impedance of input line is high, \nC9 capacitance\nmust be more than above. "
+		(exclude_from_sim no)
+		(at 55.626 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "473fadc0-3d17-4404-9955-b3bbb7928582")
 	)
 	(text "HV Vicor Temperature Sensing"
 		(exclude_from_sim no)
@@ -2347,36 +2472,6 @@
 		)
 		(uuid "6fa6e275-ce7f-4c8b-93b3-624e17f6a9ab")
 	)
-	(text "tied mounting holes to PLATE in footprint editor"
-		(exclude_from_sim no)
-		(at 111.252 28.702 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7139be9e-9230-4656-941b-496d7104cb8d")
-	)
-	(text "OV: 155-169V\nUV: 54-56V\n"
-		(exclude_from_sim no)
-		(at 98.298 69.596 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7583c733-c585-4aa3-925c-e38b58d4fcc2")
-	)
-	(text "MCU IO 5.5V max"
-		(exclude_from_sim no)
-		(at 124.46 32.004 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7e1753b9-e1ab-4031-826c-f367ba532d6f")
-	)
 	(text "High Voltage DCDC"
 		(exclude_from_sim no)
 		(at 47.498 29.718 0)
@@ -2419,16 +2514,6 @@
 		)
 		(uuid "b2e68d71-5f1c-4ed4-947d-31db2b7880cf")
 	)
-	(text "caps rated >250V\nfor transients"
-		(exclude_from_sim no)
-		(at 48.514 68.072 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c1a18ca5-2beb-46bd-8714-e592c1547e21")
-	)
 	(text "Indicator LEDs\n"
 		(exclude_from_sim no)
 		(at 235.204 105.664 0)
@@ -2439,15 +2524,16 @@
 		)
 		(uuid "c3320226-c673-4276-afb6-5556977a2a18")
 	)
-	(text "Solid cap"
+	(text "Trim down: R52 = 12k*(14.5-2.5)/(15-14.5)-56k = 232k.\nR52 1%; between TRIM and +SENSE"
 		(exclude_from_sim no)
-		(at 145.288 41.148 0)
+		(at 28.448 84.232 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.95 0.95)
 			)
+			(justify left)
 		)
-		(uuid "c7349c48-98b9-42c2-a314-e27ff3c327d0")
+		(uuid "e2f7b873-53b6-4478-932d-5d92b278a65a")
 	)
 	(text "Primary Control (HV isolated) opto disable"
 		(exclude_from_sim no)
@@ -2469,15 +2555,16 @@
 		)
 		(uuid "e5b27251-b2d9-4da5-9b8c-585bd5af0623")
 	)
-	(text "tie mounting holes to plate on footprint"
+	(text "Cin: 68uF, 200V, ESR <0.7 ohm (Cincon app note).\nPack 80-128V; 128/200 = 64%; E = 0.56J at 128V.\nAt 90% eff: Iin = 58/(0.9*80) = 0.81A at min HV.\nLoss = 6.44W at 58W; check inrush and transients."
 		(exclude_from_sim no)
-		(at 63.5 82.804 0)
+		(at 28.448 77.724 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
+			(justify left)
 		)
-		(uuid "f2b5037d-3999-4c88-9e1c-c1bafbbd819a")
+		(uuid "ee5cc8f6-a5ca-4a15-a862-5bed4d37269e")
 	)
 	(text "add indicator led math to all"
 		(exclude_from_sim no)
@@ -2496,22 +2583,46 @@
 		(uuid "0032427f-a960-4db8-893c-5f23b7bea718")
 	)
 	(junction
-		(at 130.81 43.18)
+		(at 125.73 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d5e7060-bdb2-4395-97dc-858d2698b4c7")
+		(uuid "01a1e7f0-c24a-4d40-8fe3-c3e1d1df170e")
+	)
+	(junction
+		(at 137.16 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bbee6ec-2806-41fa-a5c1-b122f290a91c")
 	)
 	(junction
 		(at 115.57 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4d83a4ec-39a0-4090-b86d-afee72ccfe10")
+		(uuid "25ac0e7c-99f4-4e11-8292-8f3e18ff8718")
+	)
+	(junction
+		(at 115.57 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "495a6cdc-9304-4505-8bd3-6bc671d9e8e7")
+	)
+	(junction
+		(at 123.19 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64888dfb-2b2a-4c98-ac18-2c86b8abfed2")
 	)
 	(junction
 		(at 144.78 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78eaed8e-19d4-4969-8f41-af88c86544a7")
+	)
+	(junction
+		(at 125.73 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f86edc0-8204-4a33-99d6-ea0e01f6f6dc")
 	)
 	(junction
 		(at 60.96 52.07)
@@ -2538,22 +2649,10 @@
 		(uuid "d1e61be9-9969-4f41-a9dc-421fc3ee9c46")
 	)
 	(junction
-		(at 123.19 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db29d58b-3b4b-401f-877d-9d45505d6b46")
-	)
-	(junction
 		(at 120.65 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7abfda9-813e-4120-9542-b8454344a6d7")
-	)
-	(junction
-		(at 115.57 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb68bfa5-49ea-4cac-80a7-e82aa792e235")
 	)
 	(junction
 		(at 54.61 154.94)
@@ -2561,18 +2660,12 @@
 		(color 0 0 0 0)
 		(uuid "f4c86f9a-1e4b-491c-8f03-f490e682196c")
 	)
-	(junction
-		(at 123.19 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa177949-6e54-4a89-b913-e7015c10c08c")
-	)
 	(no_connect
 		(at 77.47 44.45)
 		(uuid "12c14b36-fb38-4d28-a8f2-eb41436b0e1a")
 	)
 	(bus_entry
-		(at 236.22 52.07)
+		(at 254 52.07)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2581,23 +2674,13 @@
 		(uuid "5704f2e3-def2-42d1-b2cb-83609799c6be")
 	)
 	(bus_entry
-		(at 236.22 49.53)
+		(at 254 49.53)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f28d590f-deb7-4978-bb99-6528814cc331")
-	)
-	(wire
-		(pts
-			(xy 130.81 40.64) (xy 130.81 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0276bd38-44b8-45d5-8869-c401227cc5e1")
 	)
 	(wire
 		(pts
@@ -2651,33 +2734,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 40.64) (xy 123.19 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16d8cddc-2188-4433-b610-4154fd0e48ce")
-	)
-	(wire
-		(pts
-			(xy 226.06 40.64) (xy 229.87 40.64)
+			(xy 243.84 40.64) (xy 247.65 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1dc33026-c484-4db7-8552-c72414e38d8e")
-	)
-	(wire
-		(pts
-			(xy 130.81 43.18) (xy 191.77 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f006911-8b7d-43bd-8e23-ed67225e0534")
 	)
 	(wire
 		(pts
@@ -2701,6 +2764,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 40.64) (xy 123.19 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29c3a6c1-2424-441b-b309-8c3ef7f2c2e5")
+	)
+	(wire
+		(pts
 			(xy 146.05 133.35) (xy 144.78 133.35)
 		)
 		(stroke
@@ -2721,16 +2794,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 55.88) (xy 130.81 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d513caa-c33d-4cf6-b9a5-b125d724bd5f")
-	)
-	(wire
-		(pts
 			(xy 60.96 40.64) (xy 48.26 40.64)
 		)
 		(stroke
@@ -2741,7 +2804,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 55.88) (xy 123.19 50.8)
+			(xy 125.73 55.88) (xy 125.73 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2758,6 +2821,16 @@
 			(type default)
 		)
 		(uuid "43f1e627-4d15-4edd-a11c-26bf1a66d723")
+	)
+	(wire
+		(pts
+			(xy 125.73 55.88) (xy 137.16 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "499eb9dd-0623-4075-a65d-2ab082e1540b")
 	)
 	(wire
 		(pts
@@ -2791,7 +2864,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 55.88) (xy 229.87 55.88)
+			(xy 243.84 55.88) (xy 247.65 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2861,7 +2934,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 43.18) (xy 238.76 43.18)
+			(xy 243.84 43.18) (xy 256.54 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2901,7 +2974,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 55.88) (xy 123.19 55.88)
+			(xy 115.57 55.88) (xy 125.73 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2941,7 +3014,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 52.07) (xy 236.22 52.07)
+			(xy 243.84 52.07) (xy 254 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2981,13 +3054,23 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 40.64) (xy 123.19 43.18)
+			(xy 125.73 40.64) (xy 125.73 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a7020c08-03c6-4067-be0d-8720260c8c4c")
+	)
+	(wire
+		(pts
+			(xy 137.16 40.64) (xy 209.55 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab68c8a3-3137-40cf-a854-8d913dd58daf")
 	)
 	(wire
 		(pts
@@ -3011,7 +3094,7 @@
 	)
 	(bus
 		(pts
-			(xy 238.76 45.72) (xy 238.76 49.53)
+			(xy 256.54 45.72) (xy 256.54 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3041,7 +3124,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 50.8) (xy 130.81 55.88)
+			(xy 137.16 50.8) (xy 137.16 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3061,7 +3144,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 49.53) (xy 236.22 49.53)
+			(xy 243.84 49.53) (xy 254 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3091,6 +3174,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 48.26) (xy 113.03 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db0ac058-67e4-4c93-8fdd-efec8d8ee5c4")
+	)
+	(wire
+		(pts
 			(xy 48.26 40.64) (xy 48.26 43.18)
 		)
 		(stroke
@@ -3108,6 +3201,26 @@
 			(type default)
 		)
 		(uuid "e16861af-a7d8-4a40-8aeb-1567b432a154")
+	)
+	(wire
+		(pts
+			(xy 123.19 40.64) (xy 125.73 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e20afbcc-4d7d-45b0-8e5b-2e21a9b05e1f")
+	)
+	(wire
+		(pts
+			(xy 137.16 40.64) (xy 137.16 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9c3fe81-3d54-40a2-a26b-fd6da14eda0f")
 	)
 	(wire
 		(pts
@@ -3131,6 +3244,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 40.64) (xy 137.16 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b944b2-5759-4aaf-8a26-215b096b20c2")
+	)
+	(wire
+		(pts
 			(xy 113.03 55.88) (xy 115.57 55.88)
 		)
 		(stroke
@@ -3150,7 +3273,7 @@
 		(uuid "835f21b6-5da7-4f93-9f34-42c15a1fe7c7")
 	)
 	(label "HV_OUT_V"
-		(at 227.33 52.07 0)
+		(at 245.11 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3180,7 +3303,7 @@
 		(uuid "b93ceb84-0267-44a8-a73b-a4dbb0ec8ca0")
 	)
 	(label "HV_OUT_I"
-		(at 227.33 49.53 0)
+		(at 245.11 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3235,7 +3358,7 @@
 	)
 	(hierarchical_label "{HV_OUT_ADC}"
 		(shape input)
-		(at 238.76 45.72 0)
+		(at 256.54 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3246,7 +3369,7 @@
 	)
 	(hierarchical_label "VS"
 		(shape input)
-		(at 229.87 40.64 0)
+		(at 247.65 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3279,7 +3402,7 @@
 	)
 	(hierarchical_label "HV_24V_OUT"
 		(shape output)
-		(at 238.76 43.18 0)
+		(at 256.54 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3367,7 +3490,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape input)
-		(at 229.87 55.88 270)
+		(at 247.65 55.88 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3480,8 +3603,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized_US")
-		(at 123.19 46.99 0)
+		(lib_id "Device:C")
+		(at 137.16 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3490,9 +3613,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "08a515d7-9cee-416d-9302-455ce920ee6a")
-		(property "Reference" "C46"
-			(at 127 45.0849 0)
+		(uuid "10977a79-7912-4d0c-8c4a-fcf2863291ae")
+		(property "Reference" "C47"
+			(at 140.97 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3502,8 +3625,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized_US"
-			(at 127 47.6249 0)
+		(property "Value" "10uF"
+			(at 140.97 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3514,7 +3637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 46.99 0)
+			(at 138.1252 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 46.99 0)
+			(at 137.16 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3535,8 +3658,8 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, US symbol"
-			(at 123.19 46.99 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,15 +3670,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4985b580-55c0-4c4e-a875-050a0a0815fc")
+			(uuid "8146e70b-9bca-4569-a2cd-b608f7ef753f")
 		)
 		(pin "2"
-			(uuid "039686d9-9530-45af-866c-c6c18b2199e9")
+			(uuid "2164ce8f-908a-4900-aee7-438755308d8e")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C46")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -4364,88 +4487,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized_US")
-		(at 130.81 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6562287e-21b4-458f-8619-6e3e6561225e")
-		(property "Reference" "C47"
-			(at 134.62 45.0849 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Polarized_US"
-			(at 134.62 47.6249 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor, US symbol"
-			(at 130.81 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05e2804b-dea2-40f3-bc78-6811db7d0355")
-		)
-		(pin "2"
-			(uuid "4ca4ed4e-0358-4ebf-9d3a-5f49e7c65973")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 124.46 78.74 180)
 		(unit 1)
@@ -4819,7 +4860,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68u / 200V"
+		(property "Value" "68u"
 			(at 64.77 47.6249 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5114,6 +5155,86 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
 					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 119.38 48.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5de936b-0884-4c93-bbe3-4c58384fd37a")
+		(property "Reference" "R6"
+			(at 119.38 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "232k"
+			(at 119.38 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 50.038 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 119.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8ab47df1-fb64-4bc2-9e18-cc511312fda0")
+		)
+		(pin "1"
+			(uuid "b5fd78fc-552d-4797-96ae-2649b82c30a4")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5584,8 +5705,90 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Device:C")
+		(at 125.73 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f92cf6b7-959f-4646-a8cb-5b7d83866df7")
+		(property "Reference" "C46"
+			(at 129.54 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 129.54 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 126.6952 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 125.73 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d017a293-8eb0-4066-997b-556ef3333017")
+		)
+		(pin "2"
+			(uuid "2d33b24d-ff6a-419b-87f3-317c6e4ef613")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
-		(at 191.77 35.56)
+		(at 209.55 35.56)
 		(size 34.29 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5601,7 +5804,7 @@
 		)
 		(uuid "72c78d2c-2a65-43a0-ad78-90d0e31c028b")
 		(property "Sheetname" "Voltage + Current Sense"
-			(at 191.77 34.8484 0)
+			(at 209.55 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5612,7 +5815,7 @@
 			)
 		)
 		(property "Sheetfile" "sensing.kicad_sch"
-			(at 191.77 61.5446 0)
+			(at 209.55 61.5446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5623,7 +5826,7 @@
 			)
 		)
 		(pin "LV_GND" passive
-			(at 226.06 55.88 0)
+			(at 243.84 55.88 0)
 			(uuid "7b699dd9-e25c-4e54-9cd6-73e724747824")
 			(effects
 				(font
@@ -5632,8 +5835,8 @@
 				(justify right)
 			)
 		)
-		(pin "SENSE_IN" output
-			(at 191.77 43.18 180)
+		(pin "SENSE_IN" input
+			(at 209.55 40.64 180)
 			(uuid "3be094e3-9ad8-4f2d-9de3-c4d189c2fe74")
 			(effects
 				(font
@@ -5642,8 +5845,8 @@
 				(justify left)
 			)
 		)
-		(pin "SENSE_OUT" output
-			(at 226.06 43.18 0)
+		(pin "SENSE_OUT" input
+			(at 243.84 43.18 0)
 			(uuid "57f95c1a-97a8-47c1-b58e-bcb561b67d74")
 			(effects
 				(font
@@ -5653,7 +5856,7 @@
 			)
 		)
 		(pin "I_ADC" output
-			(at 226.06 49.53 0)
+			(at 243.84 49.53 0)
 			(uuid "b6beb78b-8936-4f8b-8e80-f2583ef4b7db")
 			(effects
 				(font
@@ -5663,7 +5866,7 @@
 			)
 		)
 		(pin "V_ADC" output
-			(at 226.06 52.07 0)
+			(at 243.84 52.07 0)
 			(uuid "485c177d-bb68-4a66-b4cd-4db2eea9f6e4")
 			(effects
 				(font
@@ -5673,7 +5876,7 @@
 			)
 		)
 		(pin "VS" input
-			(at 226.06 40.64 0)
+			(at 243.84 40.64 0)
 			(uuid "630fae50-751b-4077-b119-a09b1d350920")
 			(effects
 				(font
