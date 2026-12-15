@@ -286,172 +286,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Zener"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Fuse"
 			(pin_numbers
 				(hide yes)
@@ -948,19 +782,13 @@
 	)
 	(text "Charge-path blocking diode. Prevents the supp pack from \nbackfeeding into the charger output when charging is disabled."
 		(exclude_from_sim no)
-		(at 232.664 58.928 0)
+		(at 242.57 61.214 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "160b267d-2c0f-4277-a4c1-b62cb623360a")
-	)
-	(junction
-		(at 194.31 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6caceb0f-ce81-46d9-875a-d91bb8047061")
 	)
 	(junction
 		(at 116.84 73.66)
@@ -1080,6 +908,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 83.82) (xy 124.46 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ee53fc-83f9-4ad9-867b-70406d8268d0")
+	)
+	(wire
+		(pts
 			(xy 111.76 52.07) (xy 114.3 52.07)
 		)
 		(stroke
@@ -1110,16 +948,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 78.74) (xy 194.31 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54504a1e-9970-4ad6-9d36-96be862b15fe")
-	)
-	(wire
-		(pts
 			(xy 113.03 128.27) (xy 119.38 128.27)
 		)
 		(stroke
@@ -1147,16 +975,6 @@
 			(type default)
 		)
 		(uuid "6407f221-6c93-4693-8260-a0665388f9dd")
-	)
-	(wire
-		(pts
-			(xy 194.31 91.44) (xy 194.31 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b5be102-0f7c-4b97-96be-bb65f7256291")
 	)
 	(wire
 		(pts
@@ -1220,6 +1038,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 91.44) (xy 124.46 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01feba6-6799-4fe9-9d2c-a7e54c04aed3")
+	)
+	(wire
+		(pts
 			(xy 119.38 128.27) (xy 125.73 128.27)
 		)
 		(stroke
@@ -1230,7 +1058,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 78.74) (xy 219.71 78.74)
+			(xy 186.69 78.74) (xy 219.71 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1270,16 +1098,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 78.74) (xy 194.31 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1466bb8-7b70-4279-afce-4058897cf2db")
-	)
-	(wire
-		(pts
 			(xy 73.66 40.64) (xy 76.2 40.64)
 		)
 		(stroke
@@ -1287,16 +1105,6 @@
 			(type default)
 		)
 		(uuid "f21874d5-b534-474a-8b6e-17d86c5d1383")
-	)
-	(bus
-		(pts
-			(xy 151.13 77.47) (xy 154.94 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f31a1bb1-d5ee-4ef4-a454-838f4938b738")
 	)
 	(wire
 		(pts
@@ -1393,7 +1201,7 @@
 		)
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 257.81 90.17 270)
 		(effects
 			(font
@@ -1404,7 +1212,7 @@
 		(uuid "01210317-3e47-4bb6-b12c-e168e5edade7")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 114.3 52.07 270)
 		(effects
 			(font
@@ -1415,7 +1223,7 @@
 		(uuid "06003289-8ef6-487b-8495-6875657c5b51")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 163.83 173.99 270)
 		(effects
 			(font
@@ -1459,18 +1267,7 @@
 		(uuid "3f774c92-7850-491a-b890-12dca21f89a9")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
-		(at 194.31 93.98 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "472dadc0-208b-4ed0-a41b-a635617664fe")
-	)
-	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 189.23 88.9 270)
 		(effects
 			(font
@@ -1481,8 +1278,8 @@
 		(uuid "48bfcf01-73e1-478a-8dc7-7961e62b278b")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
-		(at 124.46 90.17 270)
+		(shape passive)
+		(at 124.46 92.71 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1492,7 +1289,7 @@
 		(uuid "51c4c0ed-1235-4aad-b0b4-d567713698fc")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 102.87 125.73 270)
 		(effects
 			(font
@@ -1525,7 +1322,7 @@
 		(uuid "75b6a846-14a4-4e36-ab97-452a474c58b3")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 114.3 90.17 270)
 		(effects
 			(font
@@ -1536,7 +1333,7 @@
 		(uuid "7a0ad9e3-6a39-42c5-b754-e5dbd8577ce9")
 	)
 	(hierarchical_label "LV_GND"
-		(shape bidirectional)
+		(shape passive)
 		(at 163.83 142.24 270)
 		(effects
 			(font
@@ -1557,99 +1354,6 @@
 		)
 		(uuid "d7fd085b-ca95-444b-bbbf-213a623f9430")
 	)
-	(hierarchical_label "{CC}"
-		(shape output)
-		(at 151.13 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d95b3b78-9559-4d75-af2e-64df9227eac9")
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 194.31 87.63 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "26abf28c-82f8-4cc9-b494-b506d3c876cb")
-		(property "Reference" "D3"
-			(at 196.85 86.3599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D_Zener"
-			(at 196.85 88.8999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6c4446af-a7b8-4713-9670-d809ebbb5ced")
-		)
-		(pin "1"
-			(uuid "415a7288-2195-4c81-ac3d-e4c7c2629ac7")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 124.46 78.74 0)
@@ -1661,8 +1365,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "82d0525e-82a2-4056-b841-0067ecdd068a")
-		(property "Reference" "R12"
+		(uuid "04087a2a-8e1b-4049-a44c-75ef21575566")
+		(property "Reference" "R20"
 			(at 127 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1706,7 +1410,7 @@
 				)
 			)
 		)
-		(property "Description" "-- mixed values --"
+		(property "Description" "10k resistor"
 			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1717,7 +1421,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C31850"
+		(property "LCSC P/N" "C25804"
 			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1728,29 +1432,7 @@
 				)
 			)
 		)
-		(property "Assemble" "-- mixed values --"
-			(at 124.46 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "-- mixed values --"
-			(at 124.46 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "-- mixed values --"
+		(property "P/N" "0603WAF1002T5E"
 			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1762,15 +1444,130 @@
 			)
 		)
 		(pin "1"
-			(uuid "f328feec-8a7e-433b-af9b-7ee840846cd2")
+			(uuid "82d28b43-f5e3-4a4a-8ad2-f599ec460ef6")
 		)
 		(pin "2"
-			(uuid "f7107621-fb5d-4122-a694-3e9b26d5e24a")
+			(uuid "fbed9c35-6ea9-4c0a-9894-d350f2624379")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055"
-					(reference "R12")
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 124.46 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b234929-f3b9-419f-89e1-74108db35a7b")
+		(property "Reference" "D52"
+			(at 128.27 87.9474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CHARGER_IN_LED"
+			(at 128.27 90.4874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "kicad-embed://RedLED.pdf"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red LED"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C157741"
+			(at 124.46 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "LTST-C191KRKTRED"
+			(at 124.46 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d15c2ce-bf4a-460d-a8ad-c90548ebc0c1")
+		)
+		(pin "2"
+			(uuid "ec117f51-846f-444c-b76c-cd5eaf89a200")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055"
+					(reference "D52")
 					(unit 1)
 				)
 			)
@@ -1799,7 +1596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ORA_OUT_TP"
+		(property "Value" "CHARGER_IN_TP"
 			(at 127 71.6279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1963,121 +1760,6 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055"
 					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 124.46 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e6c36580-e83c-47fc-a018-8c172a919712")
-		(property "Reference" "D2"
-			(at 128.27 86.6774 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "ORA_OUT_LED"
-			(at 128.27 89.2174 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 124.46 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-- mixed values --"
-			(at 124.46 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "-- mixed values --"
-			(at 124.46 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C125103"
-			(at 124.46 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "LTST-C193TBKT-5A"
-			(at 124.46 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f86299f-6f57-4936-b71a-6983cbd1fabd")
-		)
-		(pin "2"
-			(uuid "ca44be68-88d8-4d1e-94ac-d6eb48e1c119")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -2600,7 +2282,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff")
-		(property "Sheetname" "Supp Charger"
+		(property "Sheetname" "Supp Buck-Boost Charger"
 			(at 154.94 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2622,7 +2304,7 @@
 				(justify left top)
 			)
 		)
-		(pin "CC_VIN" input
+		(pin "CHG_VIN" input
 			(at 154.94 73.66 180)
 			(uuid "18dd5c17-847c-4b8e-8b02-3aa83dc07edf")
 			(effects
@@ -2632,7 +2314,7 @@
 				(justify left)
 			)
 		)
-		(pin "CC_VOUT" output
+		(pin "CHG_VOUT" output
 			(at 186.69 78.74 0)
 			(uuid "15523f73-42c8-4754-a3c0-6b43ae2f18d3")
 			(effects
@@ -2642,17 +2324,7 @@
 				(justify right)
 			)
 		)
-		(pin "CHARGE_EN" input
-			(at 154.94 81.28 180)
-			(uuid "36c0e974-99a8-4c5f-ba42-5f920838a066")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LV_GND" input
+		(pin "LV_GND" passive
 			(at 186.69 88.9 0)
 			(uuid "cfcd86a8-1355-4efe-9327-101744d2bd0b")
 			(effects
@@ -2660,16 +2332,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "{CC}" input
-			(at 154.94 77.47 180)
-			(uuid "38f28937-05a9-4afa-bf1e-4e46637128e8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(instances

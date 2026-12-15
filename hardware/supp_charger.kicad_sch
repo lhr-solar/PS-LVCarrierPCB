@@ -1957,7 +1957,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PG-TDSON-8-6_INF"
+			(property "Footprint" "OBBB Footprints:BSC010N04LS6ATMA1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1969,7 +1969,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSC010N04LS6-DataSheet-v02_03-EN.pdf?fileId=5546d462689a790c0168bd076e184818"
+			(property "Datasheet" "kicad-embed://BSC010N04LS6ATMA1.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1981,7 +1981,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "40V N-Channel OptiMOS 6 Power MOSFET, 1.0mΩ Max RDS(on) @ 10V, PG-TDSON-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1992,10 +1992,22 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
+			(property "P/N" " BSC010N04LS6ATMA1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC P/N" "C7220836"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2590,9 +2602,9 @@
 		)
 		(uuid "3bf52839-1846-4af4-b430-6715ccd548f4")
 	)
-	(text "382.5 450 517.5 kHZ\n"
+	(text "Freq Range: 382.5 450 517.5 kHZ\n"
 		(exclude_from_sim no)
-		(at 299.466 12.446 0)
+		(at 305.816 12.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2666,6 +2678,16 @@
 			)
 		)
 		(uuid "845f68ea-cc20-41cf-a1cd-57aca3324077")
+	)
+	(text "place close to the converter VIN, SYS or SRN and GND pins"
+		(exclude_from_sim no)
+		(at 62.738 40.386 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8eb4068e-9d9a-48bd-818c-32adb72b310a")
 	)
 	(text "Startoff Charge Programming"
 		(exclude_from_sim no)
@@ -2791,7 +2813,7 @@
 	)
 	(text "STAT LED\nON: Charging\nOFF: Charging Done / Charging Disabled\nBlink: Fault"
 		(exclude_from_sim no)
-		(at 148.844 153.924 0)
+		(at 148.844 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2904,12 +2926,6 @@
 		(uuid "7c755f5e-9155-4823-96b1-c718fff7305a")
 	)
 	(junction
-		(at 250.19 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08369ff7-5850-4788-a64b-dec4e3e07fe0")
-	)
-	(junction
 		(at 261.62 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2926,6 +2942,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a066bd5-a62e-49f5-a019-7b41d8c54a2b")
+	)
+	(junction
+		(at 162.56 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a3db27a-461f-46a2-a465-23fd6bf0b35a")
 	)
 	(junction
 		(at 143.51 74.93)
@@ -2956,6 +2978,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ba49675-aa8c-4450-aac4-a20d5151c84f")
+	)
+	(junction
+		(at 176.53 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d5215ba-07d4-4082-a793-af0ac2f75f8d")
 	)
 	(junction
 		(at 119.38 35.56)
@@ -3132,6 +3160,12 @@
 		(uuid "9f61a8fe-e17f-4aab-8796-7276415be594")
 	)
 	(junction
+		(at 250.19 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aaf28768-4704-4b61-baee-ec2dd1444840")
+	)
+	(junction
 		(at 29.21 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3244,12 +3278,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0eb066f-10b7-4932-9290-dee38d14f6d1")
-	)
-	(junction
-		(at 176.53 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f225f302-19af-4701-9bca-9e75cfb0f1b3")
 	)
 	(junction
 		(at 152.4 118.11)
@@ -3424,16 +3452,6 @@
 			(type default)
 		)
 		(uuid "10473f97-389a-4c7c-8186-c51f9bb2d320")
-	)
-	(wire
-		(pts
-			(xy 176.53 24.13) (xy 176.53 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1196eebe-b568-426e-9b05-b9d185376624")
 	)
 	(wire
 		(pts
@@ -3747,7 +3765,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 149.86) (xy 259.08 149.86)
+			(xy 246.38 149.86) (xy 250.19 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4077,16 +4095,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 161.29) (xy 250.19 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5acffaf1-eb6d-463e-a2b9-141136399cb3")
-	)
-	(wire
-		(pts
 			(xy 130.81 34.29) (xy 130.81 35.56)
 		)
 		(stroke
@@ -4097,6 +4105,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 158.75) (xy 124.46 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ec3ee4e-c6fc-4887-8f45-eb3722bc3f6d")
+	)
+	(wire
+		(pts
 			(xy 86.36 82.55) (xy 86.36 83.82)
 		)
 		(stroke
@@ -4104,16 +4122,6 @@
 			(type default)
 		)
 		(uuid "62f55dbc-ba98-4bea-9d6b-2467901ba3a5")
-	)
-	(wire
-		(pts
-			(xy 176.53 25.4) (xy 186.69 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64c9cdea-eeb4-4576-b709-2d8e8573528e")
 	)
 	(wire
 		(pts
@@ -4294,6 +4302,26 @@
 			(type default)
 		)
 		(uuid "7646065d-b05b-4af9-8f24-e9abb3fd2d8a")
+	)
+	(wire
+		(pts
+			(xy 176.53 25.4) (xy 186.69 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7656c9ff-c2c1-4eed-a837-a9c1f3963f28")
+	)
+	(wire
+		(pts
+			(xy 162.56 95.25) (xy 163.83 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "778a3da1-b667-4c33-938f-832241e62bb0")
 	)
 	(wire
 		(pts
@@ -4827,6 +4855,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 149.86) (xy 250.19 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf75f2d2-2b55-45b5-933a-71a78810dd5e")
+	)
+	(wire
+		(pts
 			(xy 143.51 130.81) (xy 144.78 130.81)
 		)
 		(stroke
@@ -4937,16 +4975,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 149.86) (xy 250.19 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2bffd93-83da-4354-964b-b67ebf8699df")
-	)
-	(wire
-		(pts
 			(xy 74.93 35.56) (xy 74.93 36.83)
 		)
 		(stroke
@@ -5034,6 +5062,16 @@
 			(type default)
 		)
 		(uuid "dbf621e8-ec34-46d2-9ab8-31a5392d3e11")
+	)
+	(wire
+		(pts
+			(xy 250.19 158.75) (xy 250.19 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de1cff70-285c-4809-9233-7f8c61818955")
 	)
 	(wire
 		(pts
@@ -5167,6 +5205,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 149.86) (xy 259.08 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec9929ee-9691-4ee0-b332-6eed5e04d2b8")
+	)
+	(wire
+		(pts
 			(xy 501.65 162.56) (xy 501.65 163.83)
 		)
 		(stroke
@@ -5174,16 +5222,6 @@
 			(type default)
 		)
 		(uuid "ed4d1a40-46d7-4874-b437-fd27e35682d1")
-	)
-	(wire
-		(pts
-			(xy 250.19 149.86) (xy 250.19 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed5f4786-60d6-40ca-9e8f-a9223a57d141")
 	)
 	(wire
 		(pts
@@ -44776,7 +44814,7 @@
 		)
 		(uuid "28b8b99d-7e82-4a26-a113-187e21d2266a")
 	)
-	(label "VIN"
+	(label "BQ_VIN"
 		(at 220.98 58.42 180)
 		(effects
 			(font
@@ -44940,17 +44978,6 @@
 		)
 		(uuid "6e577694-ac80-43e0-a793-e1585b98160f")
 	)
-	(label "R_SHUNT_OUT2"
-		(at 162.56 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left bottom)
-		)
-		(uuid "70f05dca-c5eb-4cd0-a9a8-0d2de4bf7262")
-	)
 	(label "TS"
 		(at 246.38 149.86 180)
 		(effects
@@ -45091,7 +45118,7 @@
 		)
 		(uuid "dcd43ca3-2821-4742-b762-de455861039d")
 	)
-	(label "VIN"
+	(label "BQ_VIN"
 		(at 86.36 81.28 0)
 		(effects
 			(font
@@ -45191,7 +45218,7 @@
 		(uuid "2a478449-d950-4e60-a77d-94007f03b1ac")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 29.21 38.5064 270)
 		(effects
 			(font
@@ -45212,8 +45239,20 @@
 		)
 		(uuid "304599ab-26cc-412d-96b9-e6cc4bf0b19d")
 	)
+	(hierarchical_label "CHG_VOUT"
+		(shape output)
+		(at 163.83 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "37f13f9a-abc8-4244-ab97-5f81cdc817d2")
+	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 261.62 119.38 0)
 		(effects
 			(font
@@ -45258,7 +45297,7 @@
 		(uuid "6dc6d774-b682-4f9f-bf4f-c538390a14e2")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 44.45 63.5 270)
 		(effects
 			(font
@@ -45269,7 +45308,7 @@
 		(uuid "72af02c4-c491-4d3a-843e-bbe8b35455ce")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 119.38 37.2364 270)
 		(effects
 			(font
@@ -45280,7 +45319,7 @@
 		(uuid "75a0e4f5-c181-4c9d-ad6a-6c2db6f3f590")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 219.71 147.32 180)
 		(effects
 			(font
@@ -45291,8 +45330,8 @@
 		(uuid "76382ad9-5e41-4d5e-87f1-30533e37cf6c")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
-		(at 124.46 157.48 270)
+		(shape passive)
+		(at 124.46 158.75 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45300,18 +45339,6 @@
 			(justify right)
 		)
 		(uuid "8eb156ce-812b-4017-b000-ba62fbe96a51")
-	)
-	(hierarchical_label "CC_VOUT"
-		(shape output)
-		(at 176.53 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left)
-		)
-		(uuid "99d8f934-7853-453f-bea5-44559a25f070")
 	)
 	(hierarchical_label "CE"
 		(shape bidirectional)
@@ -45325,7 +45352,7 @@
 		(uuid "9f6d4f76-820f-409e-bf4b-aa169eefe757")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 148.59 85.09 270)
 		(effects
 			(font
@@ -45336,7 +45363,7 @@
 		(uuid "a1083660-feaa-4d19-8483-cb4962f81772")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 265.43 156.21 0)
 		(effects
 			(font
@@ -45370,7 +45397,7 @@
 		(uuid "bf795fd9-28ba-423d-8e8f-e54d9c83d735")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 29.21 94.3864 270)
 		(effects
 			(font
@@ -45402,7 +45429,7 @@
 		)
 		(uuid "d29b5c35-f550-4e05-a0f2-a81de5857e5f")
 	)
-	(hierarchical_label "CC_VIN"
+	(hierarchical_label "CHG_VIN"
 		(shape input)
 		(at 29.21 25.4 180)
 		(effects
@@ -45414,7 +45441,7 @@
 		(uuid "d4528614-6017-4473-b531-e0a7c1cd1cef")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 509.27 165.1 270)
 		(effects
 			(font
@@ -45425,7 +45452,7 @@
 		(uuid "d6c0291e-8842-4268-b372-67e99afc3407")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 121.92 184.15 270)
 		(effects
 			(font
@@ -45447,7 +45474,7 @@
 		(uuid "d99c969c-3cff-4746-b55a-e3c2c835063d")
 	)
 	(hierarchical_label "LV_GND"
-		(shape input)
+		(shape passive)
 		(at 25.4 148.59 270)
 		(effects
 			(font
@@ -45502,7 +45529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 49.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -45524,7 +45551,29 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 33nF 50V X7R 0603"
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " CC0603KRX7R9BB333"
+			(at 49.53 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C106856"
 			(at 49.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -45551,8 +45600,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 171.45 134.62 180)
+		(lib_id "Device:C")
+		(at 74.93 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45560,9 +45609,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "09bbb060-3712-4693-a5f9-295b64f89742")
-		(property "Reference" "R61"
-			(at 177.8 133.35 0)
+		(uuid "0bf32814-ea05-4fa1-8c6d-dbc30df0f663")
+		(property "Reference" "C67"
+			(at 77.978 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45572,8 +45621,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 177.8 135.382 0)
+		(property "Value" "4.7u"
+			(at 77.978 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45583,8 +45632,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 173.228 134.62 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 75.8952 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45595,7 +45644,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 134.62 0)
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45605,8 +45654,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 171.45 134.62 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45616,8 +45665,8 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 171.45 134.62 0)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45627,19 +45676,8 @@
 				)
 			)
 		)
-		(property "P/N" "0603WAF1002T5E"
-			(at 171.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser P/N" " 303-0603WAF1002T5E "
-			(at 171.45 134.62 0)
+		(property "LCSC P/N" "C20416422"
+			(at 74.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45650,15 +45688,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd353b70-5988-4ab5-81a9-898408c71187")
+			(uuid "05732477-1be6-4625-910d-1464f34a0d3f")
 		)
 		(pin "2"
-			(uuid "865dc5e2-2be4-4b8d-b237-212d946d2ece")
+			(uuid "f58b5bbf-6393-48c0-a17c-366c8c8bbd84")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R61")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -45695,7 +45733,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 31.75 146.558 90)
 			(hide yes)
 			(show_name no)
@@ -45717,8 +45755,30 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 1.1kΩ ±1% 100mW 0603"
 			(at 31.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "RC0603FR-071K1L"
+			(at 31.75 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C137780"
+			(at 31.75 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45745,7 +45805,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 40.64 31.75 0)
+		(at 260.35 30.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45753,31 +45813,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "13a544d7-c7c6-4449-9cc4-35f0218e8f70")
-		(property "Reference" "C12"
-			(at 43.688 30.48 0)
+		(fields_autoplaced yes)
+		(uuid "0e2996ad-0f5f-4242-976b-ca5535715c4b")
+		(property "Reference" "C16"
+			(at 252.73 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 43.688 33.02 0)
+		(property "Value" "47n"
+			(at 255.27 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 41.6052 35.56 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 259.3848 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45788,7 +45847,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 31.75 0)
+			(at 260.35 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45798,8 +45857,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 40.64 31.75 0)
+		(property "Description" "CAP CER 47nF 50V X7R 0603"
+			(at 260.35 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CC0603KRX7R9BB473"
+			(at 260.35 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C107093"
+			(at 260.35 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45810,15 +45891,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd421ec1-25cf-427f-b537-21b8e5f89eed")
+			(uuid "d53ee731-311e-4f87-a0a5-99ed1506a7b0")
 		)
 		(pin "2"
-			(uuid "f317a66f-611a-40ca-aa7d-722cb086256e")
+			(uuid "e1cc1427-d20a-441d-8eba-7ea6b5652b4e")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C12")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -45856,7 +45937,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 226.3648 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -45878,8 +45959,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 47nF 50V X7R 0603"
 			(at 227.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CC0603KRX7R9BB473"
+			(at 227.33 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C107093"
+			(at 227.33 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45906,7 +46009,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 142.24 30.48 0)
+		(at 132.08 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45914,9 +46017,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1b5040e3-7555-4f1b-a777-edf11a08b53f")
-		(property "Reference" "C76"
-			(at 145.288 29.21 0)
+		(uuid "17fcc6e9-22cc-42b7-afce-eae7ecb29901")
+		(property "Reference" "C124"
+			(at 124.714 83.312 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45926,8 +46029,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 145.288 31.75 0)
+		(property "Value" "0.1u"
+			(at 124.714 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45937,8 +46040,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 143.2052 34.29 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 133.0452 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45949,7 +46052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 30.48 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45959,8 +46062,235 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 142.24 30.48 0)
+		(property "Description" "100nF, 50V, ±10%, X7R Multilayer Ceramic Capacitor (MLCC), 0603"
+			(at 132.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CL10B104KB8NNNC"
+			(at 132.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
+			(at 132.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8993c962-2459-469f-a408-0e7c0d44fc72")
+		)
+		(pin "1"
+			(uuid "9b7d1d40-e4d0-452d-a79a-27ef742a65c9")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.94 95.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c3a8853-a1b6-44ad-b5a8-c00b6ddb8136")
+		(property "Reference" "R15"
+			(at 154.94 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10"
+			(at 154.94 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 154.94 97.028 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10ohm resistor"
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CRCW060310R0FKEE"
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C313648"
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "197c0bb7-c258-459c-9acd-f3aa43ef6326")
+		)
+		(pin "1"
+			(uuid "9acf542b-a12e-466f-8682-b146ec1d4745")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 143.51 90.17 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e8b115e-6ee6-416e-970f-8ae889504c08")
+		(property "Reference" "C21"
+			(at 137.922 89.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "33n"
+			(at 137.922 91.694 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 143.51 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 33nF 50V X7R 0603"
+			(at 143.51 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " CC0603KRX7R9BB333"
+			(at 143.51 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C106856"
+			(at 143.51 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45971,15 +46301,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "521ca274-e719-49d9-8b55-5c8faeeb4d90")
+			(uuid "3513baa5-a050-4ef4-9fd0-a05c41b8246d")
 		)
 		(pin "2"
-			(uuid "a844e2a0-7af1-4c5a-971e-143fecdd75ef")
+			(uuid "50d3424d-aa22-4baa-9a7f-7c38234b907f")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C76")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -46101,8 +46431,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 38.1 53.34 90)
+		(lib_id "Device:C")
+		(at 52.07 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -46110,29 +46440,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2196a714-8c7c-4452-b6b8-b01e76f3a504")
-		(property "Reference" "R15"
-			(at 38.1 57.658 90)
+		(uuid "1f0d9f7d-8238-47ad-a6cb-829f4bc8d41d")
+		(property "Reference" "C65"
+			(at 55.118 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "10"
-			(at 38.1 55.626 90)
+		(property "Value" "4.7u"
+			(at 55.118 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 38.1 55.118 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 53.0352 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46143,7 +46475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 53.34 0)
+			(at 52.07 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46153,8 +46485,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 38.1 53.34 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 52.07 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46164,16 +46496,141 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "8702e654-addd-4b3b-9040-d67743ed44cb")
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 52.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 52.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "4933abfb-1e85-4872-9c83-e322a893c7aa")
+			(uuid "bf2575c4-c1a9-44d4-9471-398f4134f474")
+		)
+		(pin "2"
+			(uuid "86d731b8-10b6-49ad-a168-78560d7350c9")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R15")
+					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 40.64 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22e91fa0-5f34-48c6-9f5b-335e9de39cff")
+		(property "Reference" "C12"
+			(at 43.688 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 43.688 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 41.6052 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06cc1373-d4d3-499a-93b5-2fc3e786ddef")
+		)
+		(pin "2"
+			(uuid "a553816a-2ac3-4949-b3b4-f2c8120701c8")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -46295,87 +46752,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 153.67 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b6b5c2f-ed56-47e7-beaa-bcb76549e8a7")
-		(property "Reference" "C77"
-			(at 157.226 29.464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 157.226 32.004 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.6352 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 153.67 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31c40995-6b0f-47c0-a496-f096660d4c06")
-		)
-		(pin "2"
-			(uuid "d3e21f94-2f5a-420c-bd65-9c10d912ea93")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 224.79 144.78 0)
 		(unit 1)
@@ -46457,87 +46833,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 119.38 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f59b3c7-01f3-4eea-b1ad-2e594504c818")
-		(property "Reference" "C69"
-			(at 122.428 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 122.428 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.3452 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 119.38 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9f15055-8350-4c6d-ba58-3e749e37e053")
-		)
-		(pin "2"
-			(uuid "47312d50-0b88-4d4b-97ce-c17273d84670")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C69")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 130.81 179.07 180)
 		(unit 1)
@@ -46568,7 +46863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 132.588 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -46590,7 +46885,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 6.04kΩ ±1% 100mW 0603"
+			(at 130.81 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF6041T5E"
+			(at 130.81 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C25977"
 			(at 130.81 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -46617,90 +46934,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 254 25.4 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35e6bf4e-dd96-4ecc-99fd-30220d4b6e79")
-		(property "Reference" "R9"
-			(at 252.7299 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2"
-			(at 255.2699 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 27.178 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 254 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "044999ad-55ed-45ea-8029-6c28ced4e00e")
-		)
-		(pin "2"
-			(uuid "e4e5689e-ca27-434b-9385-a68a61fae92d")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 176.53 30.48 0)
+		(at 165.1 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -46708,9 +46943,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3f1d24de-364b-42aa-81bd-c0bde95a20de")
-		(property "Reference" "C79"
-			(at 179.324 29.21 0)
+		(uuid "33726ab7-2c19-4036-8b93-01a449d85c6a")
+		(property "Reference" "C78"
+			(at 168.148 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46721,7 +46956,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 179.324 31.75 0)
+			(at 168.148 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46731,8 +46966,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 177.4952 34.29 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 166.0652 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46743,7 +46978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 30.48 0)
+			(at 165.1 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46753,8 +46988,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 176.53 30.48 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 165.1 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 165.1 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 165.1 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46765,15 +47022,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f5066f41-e282-4c29-a3b0-c8fe24596c75")
+			(uuid "b757df9c-1615-4c88-b21d-db0d1da3da71")
 		)
 		(pin "2"
-			(uuid "a2bbcbb4-c196-4e8b-a008-82886360157d")
+			(uuid "f220b798-e02f-42fc-89be-f7824566da14")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C79")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -46861,8 +47118,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 60.96 63.5 0)
+		(lib_id "Device:C_Small")
+		(at 49.53 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -46871,9 +47128,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "41d8f62c-fc97-4f4c-92d6-7c6a9a9b0cb9")
-		(property "Reference" "C10"
-			(at 64.77 62.2299 0)
+		(uuid "44988bf4-bcd2-4541-a70b-8421439dfbc0")
+		(property "Reference" "C19"
+			(at 52.07 67.3162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46883,8 +47140,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 64.77 64.7699 0)
+		(property "Value" "33n"
+			(at 52.07 69.8562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46894,8 +47151,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 61.9252 67.31 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46906,7 +47163,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 63.5 0)
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46916,8 +47173,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 60.96 63.5 0)
+		(property "Description" "CAP CER 33nF 50V X7R 0603"
+			(at 49.53 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " CC0603KRX7R9BB333"
+			(at 49.53 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C106856"
+			(at 49.53 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46928,15 +47207,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c2761729-d062-46d2-a726-1eca3bb7a324")
+			(uuid "89757723-ca25-4287-81ab-0c12769abc4a")
 		)
 		(pin "2"
-			(uuid "5ca4cb59-c52b-45c7-bc11-ff385f4b77ba")
+			(uuid "4d5ea4bf-e8f3-4b7b-bfbf-48daa147c5a2")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C10")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -47149,8 +47428,212 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 139.7 157.48 90)
+		(lib_id "Device:R")
+		(at 149.86 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c10446c-7c00-4fbb-94e4-9c1ca10f9512")
+		(property "Reference" "R30"
+			(at 149.86 166.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 149.86 168.402 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 149.86 162.052 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "-- mixed values --"
+			(at 149.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k resistor"
+			(at 149.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C25804"
+			(at 149.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1002T5E"
+			(at 149.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cafa7c1-0029-4509-a73c-def3e8d49b0d")
+		)
+		(pin "2"
+			(uuid "fadafb41-dab6-4b22-b2e1-25bd73f598a8")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 254 25.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f430600-df88-410e-94c3-c2cede877e86")
+		(property "Reference" "R9"
+			(at 252.73 21.082 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2"
+			(at 252.476 23.114 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 254 27.178 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2Ω ±5% 200mW 0402"
+			(at 254 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CRCW04022R20JNEDHP"
+			(at 254 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C2079158"
+			(at 254 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4989af42-4cd6-4413-9b73-0d463bf10be3")
+		)
+		(pin "2"
+			(uuid "a9600619-8f56-4b56-9102-5ff56bc12e50")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 38.1 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47159,31 +47642,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4d708e85-e579-4e16-a329-99da505fe004")
-		(property "Reference" "D16"
-			(at 143.51 157.7974 90)
+		(uuid "5bb178f7-8f7f-439f-970a-59399cb20bc6")
+		(property "Reference" "R12"
+			(at 38.1 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "CHARGING_LED"
-			(at 143.51 160.3374 90)
+		(property "Value" "10"
+			(at 38.1 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 139.7 157.48 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 38.1 55.118 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47194,7 +47675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 157.48 0)
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47204,8 +47685,8 @@
 				)
 			)
 		)
-		(property "Description" "-- mixed values --"
-			(at 139.7 157.48 0)
+		(property "Description" "10ohm resistor"
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47215,8 +47696,8 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "-- mixed values --"
-			(at 139.7 157.48 0)
+		(property "P/N" "CRCW060310R0FKEE"
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47226,8 +47707,8 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C125103"
-			(at 139.7 157.48 90)
+		(property "LCSC P/N" "C313648"
+			(at 38.1 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47236,36 +47717,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "P/N" "LTST-C193TBKT-5A"
-			(at 139.7 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20c9be16-cb14-4054-b165-0b825a83f92f")
 		)
 		(pin "2"
-			(uuid "9e573274-93b1-4eec-b263-3f8394cc1bc9")
+			(uuid "2768d25f-a9bc-455b-b487-78f025876fbf")
+		)
+		(pin "1"
+			(uuid "db8c8b07-8cb8-4562-941d-a22f0fabb5bf")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "D16")
+					(reference "R12")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 130.81 30.48 0)
+		(lib_id "Device:R")
+		(at 171.45 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47273,9 +47743,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5c4dfc7e-72b4-4355-88e9-fa69c0d7005f")
-		(property "Reference" "C75"
-			(at 133.858 29.21 0)
+		(fields_autoplaced yes)
+		(uuid "5d531982-ffb6-4dae-878b-216b8b934384")
+		(property "Reference" "R27"
+			(at 173.99 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47285,8 +47756,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 133.858 31.75 0)
+		(property "Value" "10k"
+			(at 173.99 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47296,8 +47767,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 131.7752 34.29 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 169.672 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47307,8 +47778,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 130.81 30.48 0)
+		(property "Datasheet" "-- mixed values --"
+			(at 171.45 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47318,8 +47789,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 130.81 30.48 0)
+		(property "Description" "10k resistor"
+			(at 171.45 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C25804"
+			(at 171.45 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1002T5E"
+			(at 171.45 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47330,96 +47823,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf59c34f-cd49-4fce-ac00-3267b903b5fb")
+			(uuid "bff37d70-4fd3-45e5-ac72-a3c67fad18c4")
 		)
 		(pin "2"
-			(uuid "8edf9ac7-d4eb-4c08-bf9c-d9021fe1d129")
+			(uuid "851a12f7-2a4b-4212-9e48-d7518d02dc25")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 74.93 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "658030de-28d4-4709-abe5-89c6e0fd441c")
-		(property "Reference" "C67"
-			(at 77.978 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 77.978 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 75.8952 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 74.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cd30e99-e21a-474a-9c93-04cf6857e976")
-		)
-		(pin "2"
-			(uuid "3307711e-dc76-4c25-b791-461b7afbebd8")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C67")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -47456,7 +47868,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 123.698 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -47478,7 +47890,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 8.25kΩ ±1% 100mW 0603"
+			(at 121.92 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF8251T5E"
+			(at 121.92 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23113"
 			(at 121.92 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -47505,190 +47939,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 154.94 95.25 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b279ff3-b77d-4bab-9fa7-417c3112c306")
-		(property "Reference" "R30"
-			(at 154.94 90.932 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10"
-			(at 154.94 92.964 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 93.472 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 154.94 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "64d75e84-e925-4721-a39c-06af10843039")
-		)
-		(pin "1"
-			(uuid "78e37d13-448e-4276-8b16-d727aaad73de")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 250.19 156.21 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d40eab3-69ef-4dea-aefd-9ee5e3cb5958")
-		(property "Reference" "C80"
-			(at 246.888 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 246.888 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 250.19 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 250.19 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C14663"
-			(at 250.19 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "MLASH168SB7104KTNA01"
-			(at 250.19 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8c042520-f3ba-42d1-8137-9a0e4bdc3d1d")
-		)
-		(pin "1"
-			(uuid "b4e26e0f-f1f9-4ad2-b6f8-cfae055c9255")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 165.1 30.48 0)
+		(at 63.5 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47696,9 +47948,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "704e8505-71eb-4b62-b850-57d2afe29f21")
-		(property "Reference" "C78"
-			(at 168.148 29.21 0)
+		(uuid "70431a13-bd99-428e-84f8-3c917e9ac85c")
+		(property "Reference" "C66"
+			(at 66.548 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47709,7 +47961,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 168.148 31.75 0)
+			(at 66.548 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47719,8 +47971,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 166.0652 34.29 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 64.4652 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47731,7 +47983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 30.48 0)
+			(at 63.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47741,8 +47993,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 165.1 30.48 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 63.5 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 63.5 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 63.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47753,23 +48027,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "6efedd2e-5580-440d-aa44-3fef71e35aa0")
+			(uuid "be4d9b28-4d95-4f03-9a77-e1fe31621281")
 		)
 		(pin "2"
-			(uuid "7dbe6e61-03cd-484c-a4a3-d5024fd86465")
+			(uuid "875c06b5-ffb0-4453-9ff5-721542d55977")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C78")
+					(reference "C66")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 149.86 163.83 90)
+		(lib_id "Device:C")
+		(at 124.46 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47777,29 +48051,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "75f1599a-b610-4262-96e3-6a32ebd24351")
-		(property "Reference" "R11"
-			(at 150.114 168.402 90)
+		(uuid "76b6af2a-2fb7-4e50-b868-d0d503221e18")
+		(property "Reference" "C125"
+			(at 127.508 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 150.114 166.624 90)
+		(property "Value" "4.7u"
+			(at 127.508 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 149.86 165.608 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 125.4252 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47810,7 +48086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 163.83 0)
+			(at 124.46 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47820,8 +48096,30 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 149.86 163.83 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 124.46 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 124.46 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 124.46 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47832,23 +48130,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "a976b267-9eab-432a-bfb4-7b48f5a7121c")
+			(uuid "da80fdd5-78dd-4e63-b251-69f4ef5997fa")
 		)
 		(pin "2"
-			(uuid "b9114fb2-d4d1-4812-8e59-567ee94d4815")
+			(uuid "061efcdc-9c02-47e5-88bc-93bd1ee92800")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R11")
+					(reference "C125")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 259.08 144.78 0)
+		(lib_id "Device:C")
+		(at 52.07 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47856,9 +48154,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7c159254-5a3f-46ca-a4e6-b2672a51e476")
-		(property "Reference" "RT1"
-			(at 255.27 143.51 0)
+		(uuid "7a3442a1-1f14-437f-bc85-960d694040e5")
+		(property "Reference" "C13"
+			(at 55.118 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 55.118 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 53.0352 35.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47867,18 +48188,203 @@
 				)
 			)
 		)
-		(property "Value" "5.23k"
-			(at 255.27 146.05 0)
+		(property "Datasheet" ""
+			(at 52.07 31.75 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9764cf4b-b3a4-4d49-a65b-dda016b3e01d")
+		)
+		(pin "2"
+			(uuid "f9c144ff-ec2a-46e2-a4c4-6d74f7deb7c8")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 29.21 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d334489-d6c9-4111-bb95-edfb8f043f26")
+		(property "Reference" "C63"
+			(at 32.258 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 32.258 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 30.1752 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 29.21 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 29.21 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 29.21 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4b312ea-ef66-4b61-93c9-6e9ff8f17640")
+		)
+		(pin "2"
+			(uuid "501bf04d-2de7-4c83-b5d7-5f55d2b7e85e")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 143.51 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7dcf9be0-47e4-415e-be37-76c89754d9be")
+		(property "Reference" "C20"
+			(at 137.668 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33n"
+			(at 137.668 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 257.302 144.78 90)
+			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47888,8 +48394,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "-- mixed values --"
-			(at 259.08 144.78 0)
+		(property "Datasheet" ""
+			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47899,8 +48405,8 @@
 				)
 			)
 		)
-		(property "Description" "-- mixed values --"
-			(at 259.08 144.78 0)
+		(property "Description" "CAP CER 33nF 50V X7R 0603"
+			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47910,8 +48416,8 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25804"
-			(at 259.08 144.78 0)
+		(property "P/N" " CC0603KRX7R9BB333"
+			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47921,30 +48427,8 @@
 				)
 			)
 		)
-		(property "Assemble" "-- mixed values --"
-			(at 259.08 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "-- mixed values --"
-			(at 259.08 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "-- mixed values --"
-			(at 259.08 144.78 0)
+		(property "LCSC P/N" "C106856"
+			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47955,15 +48439,118 @@
 			)
 		)
 		(pin "1"
-			(uuid "72e0c8e3-1f6c-4e2c-82fc-ef6e53efce6b")
+			(uuid "65d48d41-209e-42df-9c14-4de3d733ca2a")
 		)
 		(pin "2"
-			(uuid "cee2456f-9bc4-4874-b7c9-144b7497e614")
+			(uuid "3ebd3ff7-38bc-456b-b09f-835bdbfba816")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "RT1")
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 142.24 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7eac4d1d-529f-4d15-a578-07e69bd2ff00")
+		(property "Reference" "C76"
+			(at 145.288 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 145.288 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 143.2052 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 142.24 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 142.24 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 142.24 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8170c06-900d-4c29-9d9e-5cbefc09c376")
+		)
+		(pin "2"
+			(uuid "5888a71f-132a-40c3-940a-67e4ea8a7323")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C76")
 					(unit 1)
 				)
 			)
@@ -47981,7 +48568,7 @@
 		(dnp no)
 		(uuid "8214de92-4973-4ef2-9376-0fa32fde95af")
 		(property "Reference" "RT2"
-			(at 255.27 153.67 0)
+			(at 255.524 154.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48022,7 +48609,7 @@
 				)
 			)
 		)
-		(property "Description" "-- mixed values --"
+		(property "Description" "RES 30.1kΩ ±1% 100mW 0603"
 			(at 259.08 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -48033,7 +48620,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25804"
+		(property "LCSC P/N" "C23000"
 			(at 259.08 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -48044,29 +48631,7 @@
 				)
 			)
 		)
-		(property "Assemble" "-- mixed values --"
-			(at 259.08 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "-- mixed values --"
-			(at 259.08 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "-- mixed values --"
+		(property "P/N" "0603WAF3012T5E"
 			(at 259.08 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -48093,89 +48658,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 162.56 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8a430f02-fb7e-4796-add5-5aa52b7bf3d4")
-		(property "Reference" "R77"
-			(at 165.1 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 165.1 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.782 130.81 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 162.56 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64ed3f08-809d-43c0-b34f-45609297ea69")
-		)
-		(pin "2"
-			(uuid "8242b473-2a33-486b-8958-e0e8bd15ed2d")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 63.5 87.63 0)
+		(at 74.93 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -48183,9 +48667,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8ed21912-308e-405d-acb2-48f7f7c9382b")
-		(property "Reference" "C66"
-			(at 67.056 86.614 0)
+		(uuid "87996cb9-d987-46be-8fe9-c433b1827de0")
+		(property "Reference" "C57"
+			(at 77.978 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48196,7 +48680,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 67.056 89.154 0)
+			(at 77.978 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48206,8 +48690,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 64.4652 91.44 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 75.8952 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48218,7 +48702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 87.63 0)
+			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48228,8 +48712,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 63.5 87.63 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48240,15 +48746,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2d96ff1-689a-4af3-8742-52baf1977ab8")
+			(uuid "d97e882a-5ed1-4658-a8a5-eb334e2a4046")
 		)
 		(pin "2"
-			(uuid "2b466e7a-9a6b-401f-86b4-c370fb7fdb60")
+			(uuid "456883d8-bbfe-4126-ae42-e8555e9083c5")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C66")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -48285,7 +48791,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 141.478 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -48307,7 +48813,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 10.5kΩ ±1% 100mW 0603"
+			(at 139.7 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1052T5E"
+			(at 139.7 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C22855"
 			(at 139.7 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -48334,6 +48862,418 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 63.5 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97e12fe0-8290-45f1-8498-d4f25d102091")
+		(property "Reference" "C14"
+			(at 66.548 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 66.548 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 64.4652 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 63.5 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 63.5 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 63.5 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb1428cf-d401-436d-bc20-f4c764e57fbd")
+		)
+		(pin "2"
+			(uuid "bceb56e8-6caa-4c4e-9bed-0b8f94a4a45b")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 176.53 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d853293-aa89-4b1c-9cf4-e3226af1110d")
+		(property "Reference" "C79"
+			(at 179.578 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 179.578 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 177.4952 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 176.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 176.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 176.53 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9287ef3e-1a9f-429e-ae31-2af72cb454af")
+		)
+		(pin "2"
+			(uuid "1bfaad31-e13a-4624-a8dc-8602fe27a66a")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 40.64 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3ed97ff-3f1c-41f2-9a8c-444e1b0e27de")
+		(property "Reference" "C64"
+			(at 43.688 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 43.688 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 41.6052 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 40.64 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 40.64 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 40.64 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3977984-5aac-4ab8-97bc-864ecc7af63b")
+		)
+		(pin "2"
+			(uuid "e3e60132-a841-48f3-a90b-d0e529ee5a1c")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 119.38 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a54d2ae6-eb86-4c12-b848-00ebf08c5d99")
+		(property "Reference" "C69"
+			(at 122.428 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 122.428 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 120.3452 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 119.38 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 119.38 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 119.38 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bb6aba8-1ff8-45ca-8d13-c3bda66e6b65")
+		)
+		(pin "2"
+			(uuid "b6b8878a-609e-485b-9e10-69d43d7735ab")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 233.68 25.4 90)
 		(unit 1)
@@ -48343,31 +49283,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a682707f-5de9-4204-938a-5460cd8af561")
 		(property "Reference" "R8"
-			(at 232.4099 22.86 0)
+			(at 232.41 21.082 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "2.2"
-			(at 234.9499 22.86 0)
+			(at 232.156 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 233.68 27.178 90)
 			(hide yes)
 			(show_name no)
@@ -48389,7 +49328,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "RES 2.2Ω ±5% 200mW 0402"
+			(at 233.68 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CRCW04022R20JNEDHP"
+			(at 233.68 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C2079158"
 			(at 233.68 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -48410,333 +49371,6 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 143.51 80.01 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a89a3e58-e25d-46dd-b7c9-7c6c8bc02e69")
-		(property "Reference" "C21"
-			(at 140.97 81.2738 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33n"
-			(at 140.97 78.7338 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 143.51 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9215482-b844-490f-b46b-ccf7b55c1067")
-		)
-		(pin "2"
-			(uuid "c106e708-1f7f-4fc2-99f9-2f81a2f703c8")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 49.53 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "abe387b7-087c-4eaf-84f9-23b31ebdc12b")
-		(property "Reference" "C19"
-			(at 52.07 67.3162 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33n"
-			(at 52.07 69.8562 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 49.53 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21501d95-1cc3-42e0-a46e-5fba423882fd")
-		)
-		(pin "2"
-			(uuid "7bfaa5db-74ea-4783-8dfe-3c74714a5756")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 143.51 90.17 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af4d41ad-0d9a-43cf-a1a5-da5a8fdaf0a8")
-		(property "Reference" "C20"
-			(at 140.97 91.4338 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33n"
-			(at 140.97 88.8938 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 143.51 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e724bca4-f5c4-4bb7-9f8c-3dc7e55a6317")
-		)
-		(pin "2"
-			(uuid "8b03a135-b467-4f64-94a5-ec15aaa5d527")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 52.07 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b52d4fc6-188b-4913-9373-80afcc473cc4")
-		(property "Reference" "C13"
-			(at 55.118 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 55.118 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.0352 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 52.07 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f47013a-dca0-4cac-ba99-2f3d6fd0417a")
-		)
-		(pin "2"
-			(uuid "5a6b8ab6-a0a3-4457-9afc-b500985d48db")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -48846,251 +49480,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 86.36 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b66ca6b6-3ab3-48cc-8ad5-3332cc514306")
-		(property "Reference" "C68"
-			(at 89.154 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 89.154 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.3252 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 86.36 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb095506-e023-4e27-bac4-3ae1e5da9d21")
-		)
-		(pin "2"
-			(uuid "cf1f4c90-4728-4c4f-b7c6-d4661f216af7")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 124.46 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b792ad1e-3bd9-4cc8-89e9-6bc7c423ddad")
-		(property "Reference" "C17"
-			(at 128.27 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 128.27 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.4252 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ceramic Capacitor"
-			(at 124.46 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c6ffb991-9d5d-44d9-a2f6-fff9032d55fc")
-		)
-		(pin "1"
-			(uuid "f65e788a-fb8f-420b-8989-604a4236f9a5")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 152.4 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7facdfb-d138-4835-b7de-d7bcb4c1e48c")
-		(property "Reference" "R76"
-			(at 154.94 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 154.94 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 150.622 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 152.4 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05e67877-4b49-40eb-9086-ca8fb32441fb")
-		)
-		(pin "2"
-			(uuid "871e8cb1-e973-4b44-a059-642f308e0ae3")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 243.84 25.4 90)
 		(unit 1)
@@ -49179,6 +49568,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C19190850"
+			(at 243.84 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ef8b75b-e104-43db-a011-8b4ee922b17f")
 		)
@@ -49195,8 +49595,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 86.36 31.75 0)
+		(lib_id "Device:LED")
+		(at 139.7 157.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49204,31 +49604,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b88b2fc2-1c50-4881-91e6-221daa3f9062")
-		(property "Reference" "C62"
-			(at 89.154 30.48 0)
+		(fields_autoplaced yes)
+		(uuid "bc69f975-8e02-4cc4-b5c1-563278c9169c")
+		(property "Reference" "D53"
+			(at 143.51 157.7974 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 89.154 33.02 0)
+		(property "Value" "CHARGING_LED"
+			(at 143.51 160.3374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 87.3252 35.56 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 139.7 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49238,8 +49639,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 86.36 31.75 0)
+		(property "Datasheet" "kicad-embed://RedLED.pdf"
+			(at 139.7 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49249,8 +49650,41 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 86.36 31.75 0)
+		(property "Description" "Red LED"
+			(at 139.7 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 139.7 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C157741"
+			(at 139.7 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "LTST-C191KRKTRED"
+			(at 139.7 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49261,23 +49695,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "21dfacf3-bbbd-48e3-ad37-ab7ed4dcf225")
+			(uuid "0466b1bb-ff59-4e4e-adf2-f8c63bd88154")
 		)
 		(pin "2"
-			(uuid "fb952f1b-9c9a-48f2-9e42-eaf65e4e0b6c")
+			(uuid "87a6f6ee-466b-4c00-92b1-8af695b00e63")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C62")
+					(reference "D53")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 63.5 31.75 0)
+		(lib_id "Device:R")
+		(at 152.4 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49285,9 +49719,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c36b83da-ba11-475e-9ccc-678e95db7e92")
-		(property "Reference" "C14"
-			(at 67.056 30.734 0)
+		(fields_autoplaced yes)
+		(uuid "be98773d-c76e-471a-8243-a473949c45b1")
+		(property "Reference" "R67"
+			(at 154.94 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49297,8 +49732,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 67.056 33.274 0)
+		(property "Value" "4.7k"
+			(at 154.94 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49308,8 +49743,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 64.4652 35.56 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 150.622 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49320,7 +49755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 31.75 0)
+			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49330,8 +49765,30 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 63.5 31.75 0)
+		(property "Description" "RES 4.7kΩ ±1% 100mW 0603"
+			(at 152.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " 0603WAF4701T5E"
+			(at 152.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23162"
+			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49342,15 +49799,119 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c3c15e4-d15a-44d2-8851-e21a71bb57f6")
+			(uuid "fb773c89-fb13-4ba5-b878-a08688867c22")
 		)
 		(pin "2"
-			(uuid "37ef0f23-e434-4399-9ed1-269ad39dfee0")
+			(uuid "833d8e91-e422-4da8-a06a-31f9f127b03e")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C14")
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 143.51 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7d63d98-c479-4a1f-b617-81ecbef88d44")
+		(property "Reference" "R66"
+			(at 146.05 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 146.05 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 141.732 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7kΩ ±1% 100mW 0603"
+			(at 143.51 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " 0603WAF4701T5E"
+			(at 143.51 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23162"
+			(at 143.51 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "411e5db0-4278-4c70-9e9f-cdbb627d597c")
+		)
+		(pin "2"
+			(uuid "e65f6b96-266b-4a3d-aaf5-c361f2726106")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -49390,7 +49951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PG-TDSON-8-6_INF"
+		(property "Footprint" "OBBB Footprints:BSC010N04LS6ATMA1"
 			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -49402,7 +49963,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSC010N04LS6-DataSheet-v02_03-EN.pdf?fileId=5546d462689a790c0168bd076e184818"
+		(property "Datasheet" "kicad-embed://BSC010N04LS6ATMA1.pdf"
 			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -49414,7 +49975,29 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "40V N-Channel OptiMOS 6 Power MOSFET, 1.0mΩ Max RDS(on) @ 10V, PG-TDSON-8"
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" " BSC010N04LS6ATMA1"
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C7220836"
 			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -49459,8 +50042,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 260.35 30.48 180)
+		(lib_id "Device:R")
+		(at 154.94 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49469,412 +50052,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cad083b5-d139-435b-a88d-5f3e5dcdb487")
-		(property "Reference" "C16"
-			(at 252.73 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47n"
-			(at 255.27 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.3848 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 260.35 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c98077a4-0c37-4d72-880d-ba2c2fb4e645")
-		)
-		(pin "2"
-			(uuid "963d1542-2680-4838-8fa1-978b7c297d46")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 74.93 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbeac2b3-cd84-44c4-8bd8-88477c34de4d")
-		(property "Reference" "C57"
-			(at 77.978 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 77.978 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 75.8952 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 74.93 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "055c59de-8e21-426e-9f06-6b622dd58ab9")
-		)
-		(pin "2"
-			(uuid "efac8ad2-a201-4749-842b-77579dacba79")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 52.07 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "db3c020a-05a9-4fcb-9bc5-734296363ef0")
-		(property "Reference" "C65"
-			(at 55.118 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 55.118 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.0352 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 52.07 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81a65c32-59d2-4840-80aa-b7302f124993")
-		)
-		(pin "2"
-			(uuid "83a7d94c-9e8c-44b6-adc3-1e6f1e5befea")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 29.21 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dfde3226-198c-4dca-a191-f556cefe4d8f")
-		(property "Reference" "C63"
-			(at 32.258 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 32.258 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.1752 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 29.21 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "686c3329-a4ec-4c8a-8529-73bc08d68ee5")
-		)
-		(pin "2"
-			(uuid "765888be-55ff-4bed-9b93-960bdf7bdb97")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 40.64 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2352702-6439-42d2-a1a3-05ab05212aa2")
-		(property "Reference" "C64"
-			(at 43.688 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 43.688 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.6052 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 40.64 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39c21eb8-f867-4734-ae1c-48719c33157d")
-		)
-		(pin "2"
-			(uuid "91a73a9f-1633-4e99-9c98-cb1cfd28de6f")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 154.94 74.93 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e270dd12-2e69-42b9-a18f-156395752296")
-		(property "Reference" "R66"
-			(at 154.94 79.756 90)
+		(uuid "cabb5700-7c30-40f4-a1ed-651e862224b3")
+		(property "Reference" "R14"
+			(at 154.94 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49884,7 +50064,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 154.94 77.724 90)
+			(at 154.94 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49893,8 +50073,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 154.94 73.152 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 154.94 76.708 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49915,7 +50095,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10ohm resistor"
+			(at 154.94 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CRCW060310R0FKEE"
+			(at 154.94 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C313648"
 			(at 154.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -49927,15 +50129,737 @@
 			)
 		)
 		(pin "2"
-			(uuid "2a29983e-e31f-4b7b-8c38-200e958633e9")
+			(uuid "d988f45c-8caf-406b-92ff-078f2bbed1b0")
 		)
 		(pin "1"
-			(uuid "17a837f3-4285-4056-a85d-ec34fecc7268")
+			(uuid "8df65088-ec37-43e9-a92d-e365b6b30bb9")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R66")
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 153.67 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cad92fdf-b0a4-4028-8b43-41397d3769fb")
+		(property "Reference" "C77"
+			(at 156.718 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 156.718 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 154.6352 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 153.67 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 153.67 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 153.67 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3d76ea1-d6d2-4dbc-b494-03a68f459fbb")
+		)
+		(pin "2"
+			(uuid "aa739705-58f8-456f-bffa-47cca3447f3a")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 162.56 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc6d3133-ff26-466c-b022-0c7700c4df19")
+		(property "Reference" "R26"
+			(at 165.1 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 165.1 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 160.782 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "-- mixed values --"
+			(at 162.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k resistor"
+			(at 162.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C25804"
+			(at 162.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1002T5E"
+			(at 162.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce3c11cc-e0be-4286-ab11-876329f71fc4")
+		)
+		(pin "2"
+			(uuid "e707fff3-1c7d-477b-bcec-9cccb8911239")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130.81 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d08b7a9d-0d52-479e-9c2f-754f406118d1")
+		(property "Reference" "C75"
+			(at 133.858 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 133.858 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 131.7752 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17ea0b5a-0bb3-4890-89b8-d3a773310915")
+		)
+		(pin "2"
+			(uuid "46b56053-98f3-490f-a6a9-24c0068a07d6")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 60.96 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5fd47af-3e72-4320-ad57-02c625c20405")
+		(property "Reference" "C123"
+			(at 64.77 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 64.77 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 61.9252 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF, 50V, ±10%, X7R Multilayer Ceramic Capacitor (MLCC), 0603"
+			(at 60.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CL10B104KB8NNNC"
+			(at 60.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
+			(at 60.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6081fda-68da-4f17-94fc-d69634192779")
+		)
+		(pin "1"
+			(uuid "790dd4eb-451e-4175-a902-0b1f74a3e355")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 38.1 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7fe9175-1f42-4f96-8a00-bffd1622d8ec")
+		(property "Reference" "R13"
+			(at 38.1 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10"
+			(at 38.1 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 38.1 75.438 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10ohm resistor"
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CRCW060310R0FKEE"
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C313648"
+			(at 38.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2fa37508-0aad-485a-b553-024df429aa15")
+		)
+		(pin "1"
+			(uuid "96d00989-7b2e-4fe9-9566-a8b704781c22")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 86.36 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3e4dd45-e7c1-4c72-8377-b887a5456f3e")
+		(property "Reference" "C62"
+			(at 89.408 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 89.408 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 87.3252 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 86.36 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 86.36 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 86.36 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8edcb3d0-76cc-4e39-b557-b0b719887051")
+		)
+		(pin "2"
+			(uuid "043830a6-ca1c-47f5-a564-d28a4fabf899")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "C62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 259.08 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8571dd6-cdce-4dab-8ee6-ab58260ef4a9")
+		(property "Reference" "RT1"
+			(at 252.73 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.23k"
+			(at 251.968 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 257.302 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "-- mixed values --"
+			(at 259.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 5.23kΩ ±1% 100mW 0603"
+			(at 259.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23068"
+			(at 259.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF5231T5E"
+			(at 259.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6916d5f0-a6b0-4e7f-8569-42c0d2c1afe9")
+		)
+		(pin "2"
+			(uuid "87c3b5f6-5482-4b54-8866-1c358217c048")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
+					(reference "RT1")
 					(unit 1)
 				)
 			)
@@ -49974,7 +50898,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 30.1752 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -49996,7 +50920,29 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 29.21 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 29.21 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
 			(at 29.21 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -50023,8 +50969,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 143.51 123.19 0)
+		(lib_id "Device:C")
+		(at 86.36 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50032,10 +50978,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eeade692-61da-455f-8e3b-edcf97f77a6d")
-		(property "Reference" "R75"
-			(at 146.05 121.9199 0)
+		(uuid "effa1edf-b0e7-4a03-b17a-edabf8c18961")
+		(property "Reference" "C68"
+			(at 89.408 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50045,8 +50990,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 146.05 124.4599 0)
+		(property "Value" "4.7u"
+			(at 89.408 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50056,8 +51001,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 141.732 123.19 90)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 87.3252 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50068,7 +51013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 123.19 0)
+			(at 86.36 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50078,8 +51023,30 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 143.51 123.19 0)
+		(property "Description" "CAP CER 4.7uF 50V X7R 0805"
+			(at 86.36 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TCC0805X7R475K500FT"
+			(at 86.36 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C20416422"
+			(at 86.36 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50090,15 +51057,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b1f23f8-263f-464b-9c93-3baa93cfc15d")
+			(uuid "a2030b33-86a0-4865-a973-75f7381a963f")
 		)
 		(pin "2"
-			(uuid "c506bfd9-8c24-4d50-8dfd-08a694a88de0")
+			(uuid "6b0d6122-a19f-44a9-816f-6eb2a0e14488")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R75")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -50258,87 +51225,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 38.1 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f850f37e-6067-497a-8888-ae039a7a612d")
-		(property "Reference" "R14"
-			(at 38.1 68.834 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10"
-			(at 38.1 70.866 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 75.438 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 38.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "61efd981-fed1-491e-8e1c-81901867b4c4")
-		)
-		(pin "1"
-			(uuid "56e43e9c-e80d-49e1-90c3-08232503d994")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 132.08 85.09 180)
+		(at 250.19 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50346,10 +51234,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fdd21d7a-134a-4064-95aa-19b8554122ab")
-		(property "Reference" "C22"
-			(at 128.27 86.3601 0)
+		(uuid "f595b6d9-ed03-4005-94e0-8b72185077ea")
+		(property "Reference" "C126"
+			(at 242.062 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50360,7 +51247,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 128.27 83.8201 0)
+			(at 242.062 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50370,8 +51257,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 131.1148 81.28 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 251.1552 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50382,7 +51269,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 85.09 0)
+			(at 250.19 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50392,8 +51279,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 132.08 85.09 0)
+		(property "Description" "100nF, 50V, ±10%, X7R Multilayer Ceramic Capacitor (MLCC), 0603"
+			(at 250.19 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50403,16 +51290,38 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "8f82f10c-7c5d-4763-9e75-b05921f1ba6e")
+		(property "P/N" "CL10B104KB8NNNC"
+			(at 250.19 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
+			(at 250.19 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "c5994c8a-50a6-4f9b-9c02-a860963bfc13")
+			(uuid "b3fc5af5-c20e-4cbc-880f-a1113e3b7155")
+		)
+		(pin "1"
+			(uuid "e3a42aea-08a2-40cc-8a1f-af52ff638386")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/b521073a-8409-41eb-9cdc-cffa14c92055/ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff"
-					(reference "C22")
+					(reference "C126")
 					(unit 1)
 				)
 			)
