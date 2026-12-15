@@ -2784,6 +2784,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 110.49) (xy 143.51 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02c7936c-dea3-44ca-a43f-1b4d7c4aaa0c")
+	)
+	(wire
+		(pts
 			(xy 68.58 168.91) (xy 68.58 171.45)
 		)
 		(stroke
@@ -3184,7 +3194,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 44.45) (xy 146.05 46.99)
+			(xy 146.05 43.18) (xy 146.05 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3581,6 +3591,16 @@
 			(type default)
 		)
 		(uuid "e5467e28-cc30-482e-93df-0fee1bd2efd4")
+	)
+	(wire
+		(pts
+			(xy 243.84 115.57) (xy 243.84 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e54dfe1b-b993-49e4-ae3f-30e12a5cf4b0")
 	)
 	(wire
 		(pts
@@ -17849,6 +17869,17 @@
 		)
 		(uuid "f124f5dc-6f14-43b5-bd0d-7fbead418759")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 146.05 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0315893a-e32e-42c7-9c61-0042c91ca62a")
+	)
 	(hierarchical_label "HV_GND"
 		(shape passive)
 		(at 53.34 54.61 270)
@@ -18014,6 +18045,17 @@
 		)
 		(uuid "8c2dfb24-11b3-408c-9797-ccff95a41d85")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 143.51 110.49 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90bcfdec-33e6-48b2-8dec-b2099ca7a2c6")
+	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
 		(at 212.09 27.94 270)
@@ -18036,6 +18078,17 @@
 		)
 		(uuid "9bb7cc51-b976-4bd3-a21c-bd378b9f3e65")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 243.84 115.57 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9fe65b1a-9372-4f24-bf24-7f10d6796ba7")
+	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
 		(at 243.84 132.08 270)
@@ -18057,6 +18110,17 @@
 			(justify right)
 		)
 		(uuid "a439de61-fff8-4af9-9d9d-138c4c134fa9")
+	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 143.51 165.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a59f621d-e61c-4fc3-90ae-a0db81f59382")
 	)
 	(hierarchical_label "HV_GND"
 		(shape passive)
@@ -19482,161 +19546,6 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 143.51 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "468464c3-0bb2-4ea4-a248-606704d63b16")
-		(property "Reference" "#PWR021"
-			(at 143.51 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 147.574 162.814 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 143.51 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5580b7a6-204f-431f-80ea-9617796a8141")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 143.51 111.76 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48643c67-b289-4c6c-9a37-40df77113305")
-		(property "Reference" "#PWR023"
-			(at 143.51 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 143.51 107.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 143.51 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "19ae7a06-207c-4022-bffd-8c8fdd1b328a")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
 		(at 135.89 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -20069,83 +19978,6 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 146.05 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8491e883-18ff-48c0-b8e4-367b15c665f3")
-		(property "Reference" "#PWR022"
-			(at 146.05 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 145.542 39.878 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44f9c417-c73d-43ba-b16e-ee47f8cba897")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -21137,84 +20969,6 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
 					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 243.84 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d5d00e76-c6ce-4d41-ac67-129e0f3839f8")
-		(property "Reference" "#PWR024"
-			(at 243.84 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 243.84 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 243.84 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95f0d02e-331c-40e0-af71-83ce4d472099")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/22cc1fb0-4176-4c01-b88e-6af93ab0f3a2"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)
