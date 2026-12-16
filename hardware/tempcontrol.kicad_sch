@@ -1458,7 +1458,7 @@
 		(uuid "f977394a-c4ed-48f8-a247-bf07f383a2c2")
 	)
 	(image
-		(at 58.42 46.99)
+		(at 49.53 45.72)
 		(scale 0.456057)
 		(uuid "a937f105-6a8d-4b90-b024-b2dbd518eb06")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAqgAAAKWCAYAAACFyGuBAAAMTGlDQ1BJQ0MgUHJvZmlsZQAASImV"
@@ -5849,7 +5849,7 @@
 		)
 		(uuid "2811e04c-2bc7-4e96-afcf-143c4a09612a")
 	)
-	(label "I2C_SCL"
+	(label "SCL"
 		(at 101.6 39.37 0)
 		(effects
 			(font
@@ -5969,7 +5969,7 @@
 		)
 		(uuid "af756614-5260-49dc-9a88-fb2c177567b3")
 	)
-	(label "I2C_SDA"
+	(label "SDA"
 		(at 101.6 36.83 0)
 		(effects
 			(font
@@ -6113,7 +6113,7 @@
 		)
 		(uuid "27e46dd9-9e03-400b-9739-56811cfda3bd")
 	)
-	(hierarchical_label "FAN_ALERT"
+	(hierarchical_label "FAN_INT"
 		(shape output)
 		(at 107.95 54.61 180)
 		(effects
@@ -6168,17 +6168,6 @@
 		)
 		(uuid "807817f1-ee58-4f0a-aceb-875a7a7cf4b9")
 	)
-	(hierarchical_label "{I2C}"
-		(shape bidirectional)
-		(at 99.06 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "88a38fb9-049a-4c33-8950-89c5bd8d7f17")
-	)
 	(hierarchical_label "FAN+"
 		(shape input)
 		(at 176.53 49.53 90)
@@ -6189,17 +6178,6 @@
 			(justify left)
 		)
 		(uuid "8c2319bf-b89a-4865-bb10-65cefc3bacd2")
-	)
-	(hierarchical_label "FAN_ALERT"
-		(shape output)
-		(at 92.71 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9e87edfd-a767-4db8-ac14-81fb7525807c")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -6277,6 +6255,28 @@
 			(justify left)
 		)
 		(uuid "e151f5cb-3b38-46f3-9bd1-223e52ca1f0c")
+	)
+	(hierarchical_label "FAN_I2C{SDA SCL}"
+		(shape bidirectional)
+		(at 99.06 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2bbd5cb-3854-409f-a45e-9691c1c0f0e5")
+	)
+	(hierarchical_label "FAN_INT"
+		(shape output)
+		(at 92.71 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb5fd9b5-e0ca-4979-a085-bdd6a8440c2f")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)

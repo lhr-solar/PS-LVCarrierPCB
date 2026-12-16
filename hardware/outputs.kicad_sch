@@ -5,6 +5,164 @@
 	(uuid "697dc174-53f9-44dc-b3f5-c865d1e3a790")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Conn_01x02_1"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J10"
+				(at 4.318 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PDU_12V"
+				(at 6.858 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LHRS_Connectors:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1_1"
+				(rectangle
+					(start -1.27 -0.127)
+					(end 0 0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.667)
+					(end 0 -2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -3.81)
+					(end 1.27 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1406,7 +1564,7 @@
 		(at 226.06 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "52df0374-316c-45d0-90ef-e850dc4039f3")
+		(uuid "3ee1c941-3a13-404f-9ad1-48e7c05bbbf0")
 	)
 	(junction
 		(at 54.61 132.08)
@@ -1470,13 +1628,13 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 67.31) (xy 247.65 67.31)
+			(xy 247.65 72.39) (xy 245.11 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05676a3b-0c8b-4fa6-9999-0895e48453dd")
+		(uuid "0388894e-4ffd-4cf4-b6a1-fb21540c3f20")
 	)
 	(wire
 		(pts
@@ -1547,6 +1705,16 @@
 			(type default)
 		)
 		(uuid "1fd541c3-cae4-426e-853c-f368bc5515d4")
+	)
+	(wire
+		(pts
+			(xy 226.06 69.85) (xy 247.65 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238f659e-3c74-4f2d-b317-fe24b5afe310")
 	)
 	(wire
 		(pts
@@ -1640,6 +1808,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 133.35) (xy 223.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52482905-14ff-4a72-a67c-436dda953e4a")
+	)
+	(wire
+		(pts
 			(xy 54.61 133.35) (xy 54.61 132.08)
 		)
 		(stroke
@@ -1657,6 +1835,16 @@
 			(type default)
 		)
 		(uuid "53634a10-2e84-4ca1-a4c6-6957e5e1960c")
+	)
+	(wire
+		(pts
+			(xy 245.11 72.39) (xy 245.11 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9b990f-f8eb-43b2-a17a-87de5d13d950")
 	)
 	(wire
 		(pts
@@ -1720,6 +1908,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 69.85) (xy 226.06 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c5344e0-883f-4e7b-b148-8b8e6c9beae8")
+	)
+	(wire
+		(pts
 			(xy 58.42 66.04) (xy 58.42 64.77)
 		)
 		(stroke
@@ -1777,6 +1975,16 @@
 			(type default)
 		)
 		(uuid "93023ed2-7e3c-4178-b486-a8bbdf40a59a")
+	)
+	(wire
+		(pts
+			(xy 137.16 133.35) (xy 137.16 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9422f840-12cf-4de5-910c-dd0eba62beb9")
 	)
 	(bus
 		(pts
@@ -1837,6 +2045,16 @@
 			(type default)
 		)
 		(uuid "aef61b5a-a78c-4fb9-a017-9292c511e7ed")
+	)
+	(wire
+		(pts
+			(xy 134.62 92.71) (xy 134.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70c865b-0caf-4692-bfbf-4f1aef8987b8")
 	)
 	(wire
 		(pts
@@ -1958,16 +2176,6 @@
 		)
 		(uuid "e3a860cc-4c05-4f23-9018-16c127d18d04")
 	)
-	(wire
-		(pts
-			(xy 223.52 69.85) (xy 247.65 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4c23d4f-8731-4b1d-b745-f4d0bc7aeee2")
-	)
 	(bus
 		(pts
 			(xy 95.25 74.93) (xy 97.79 74.93)
@@ -2048,17 +2256,6 @@
 		)
 		(uuid "e95a5de0-866c-4ede-84d5-fdf24ff177eb")
 	)
-	(hierarchical_label "LV_GND"
-		(shape input)
-		(at 137.16 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "02917de2-e8be-4965-83fe-8721f0bed36e")
-	)
 	(hierarchical_label "PS_SENSE_INT"
 		(shape output)
 		(at 97.79 77.47 0)
@@ -2083,7 +2280,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
-		(at 236.22 67.31 270)
+		(at 245.11 73.66 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2091,17 +2288,6 @@
 			(justify right)
 		)
 		(uuid "17d1d28d-56bd-4d35-b75d-aba4cdd9279a")
-	)
-	(hierarchical_label "LV_GND"
-		(shape input)
-		(at 134.62 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2fe15aeb-4cab-4a53-bffc-e2124d965817")
 	)
 	(hierarchical_label "HSS_FLT_WAKE"
 		(shape input)
@@ -2169,17 +2355,6 @@
 		)
 		(uuid "5e394a4e-d765-4b15-8a06-56bb79a992a0")
 	)
-	(hierarchical_label "LV_GND"
-		(shape input)
-		(at 223.52 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6fc3ccc1-467b-4265-ac5e-5cdc8a7cf118")
-	)
 	(hierarchical_label "12V_FUSED"
 		(shape input)
 		(at 54.61 119.38 180)
@@ -2204,6 +2379,17 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
+		(at 223.52 134.62 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a170b778-72ee-4da2-b3cf-3fc65f9d649d")
+	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
 		(at 204.47 128.27 270)
 		(effects
 			(font
@@ -2214,7 +2400,7 @@
 		(uuid "a5fdf811-65d5-4021-af21-d094efa40a80")
 	)
 	(hierarchical_label "{HSS}"
-		(shape input)
+		(shape bidirectional)
 		(at 162.56 124.46 180)
 		(effects
 			(font
@@ -2270,6 +2456,17 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
+		(at 137.16 134.62 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ee660a55-3b52-4e09-9f14-5a06ba9d28a9")
+	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
 		(at 58.42 83.82 270)
 		(effects
 			(font
@@ -2278,6 +2475,17 @@
 			(justify right)
 		)
 		(uuid "f75b9a14-2c33-46d4-b6ff-a89e64dce601")
+	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 134.62 92.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "faf8457a-1ba4-49ab-8904-a6d3fd814220")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -4249,8 +4457,9 @@
 		)
 	)
 	(symbol
+		(lib_name "Conn_01x02_1")
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 252.73 67.31 0)
+		(at 252.73 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4260,7 +4469,7 @@
 		(dnp no)
 		(uuid "e66fd77c-c84a-4874-87c9-016b64ff8804")
 		(property "Reference" "J10"
-			(at 257.048 67.31 0)
+			(at 257.048 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4280,7 +4489,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Connectors:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
-			(at 252.73 67.31 0)
+			(at 252.73 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4291,7 +4500,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 67.31 0)
+			(at 252.73 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4302,7 +4511,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 67.31 0)
+			(at 252.73 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

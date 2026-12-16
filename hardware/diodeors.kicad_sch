@@ -735,6 +735,16 @@
 	)
 	(wire
 		(pts
+			(xy 0.1905 0.1905) (xy 5.2705 0.1905)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "96998bba-bd98-4847-973b-099f145f7681")
+	)
+	(wire
+		(pts
 			(xy 104.14 151.13) (xy 107.95 151.13)
 		)
 		(stroke
@@ -742,6 +752,16 @@
 			(type default)
 		)
 		(uuid "a172eef8-670f-4499-98c0-e7fd81d95edc")
+	)
+	(wire
+		(pts
+			(xy 5.2705 1.4605) (xy 5.2705 0.1905)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "a4fe357c-6fdd-4503-a258-46064ddf6540")
 	)
 	(wire
 		(pts
@@ -835,6 +855,17 @@
 		)
 		(uuid "560b0570-3936-438d-b227-56805b5b11f8")
 	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 147.32 72.39 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6af69fe8-5944-4473-b020-14cf257d7f45")
+	)
 	(hierarchical_label "SUPP_12V_FUSED"
 		(shape input)
 		(at 104.14 59.69 180)
@@ -846,6 +877,17 @@
 		)
 		(uuid "6c45f99d-5bb6-488b-9b69-ff0484cddf78")
 	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 147.32 118.11 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78e89015-b624-41c1-af1d-55148f941b8c")
+	)
 	(hierarchical_label "HV_12V_FUSED"
 		(shape input)
 		(at 104.14 105.41 180)
@@ -856,6 +898,17 @@
 			(justify right)
 		)
 		(uuid "c6436a2a-2735-4c79-9d99-7c8250177673")
+	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 147.32 163.83 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f1791f8f-e9b2-44ba-bb74-842fbc4c394e")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -978,85 +1031,6 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/1bb70e84-a5b9-4a48-ae28-663d6ef6e6b1"
 					(reference "R81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 147.32 163.83 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34f28009-e309-4ce8-866b-0136047ef814")
-		(property "Reference" "#PWR036"
-			(at 147.32 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LV_GND"
-			(at 147.32 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db67d461-a141-4a02-ae0b-98de635bb997")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/1bb70e84-a5b9-4a48-ae28-663d6ef6e6b1"
-					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -1222,7 +1196,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 147.32 118.11 0)
+		(at 5.2705 1.4605 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1232,88 +1206,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "77bbc6c0-c8d1-4bcd-9667-dd229ad8f68a")
-		(property "Reference" "#PWR031"
-			(at 147.32 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LV_GND"
-			(at 147.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "602531eb-e9fd-4b29-bb20-ebd85bd9df4b")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/1bb70e84-a5b9-4a48-ae28-663d6ef6e6b1"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 147.32 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a5cc597e-745c-4c2e-a9cb-3b56bdede0df")
+		(uuid "7a43d311-b2af-4d10-b95e-fc7b64c9ef14")
 		(property "Reference" "#PWR012"
-			(at 147.32 78.74 0)
+			(at 5.2705 7.8105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1324,7 +1219,7 @@
 			)
 		)
 		(property "Value" "LV_GND"
-			(at 147.32 77.47 0)
+			(at 5.2705 6.5405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1334,7 +1229,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 72.39 0)
+			(at 5.2705 1.4605 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1345,7 +1240,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 72.39 0)
+			(at 5.2705 1.4605 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1356,7 +1251,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 72.39 0)
+			(at 5.2705 1.4605 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1367,7 +1262,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "74ccd8cb-e062-4481-936b-b7fd62c7f99c")
+			(uuid "703db33f-84e2-4b52-b046-fb973501cbea")
 		)
 		(instances
 			(project "PS-LVCarrier"
