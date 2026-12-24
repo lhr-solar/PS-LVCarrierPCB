@@ -199,9 +199,10 @@
 						(type outline)
 					)
 				)
-				(circle
-					(center 0 0)
-					(radius 2.6162)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
 					(stroke
 						(width 0.127)
 						(type default)
@@ -210,10 +211,9 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27)
-					)
+				(circle
+					(center 0 0)
+					(radius 2.6162)
 					(stroke
 						(width 0.127)
 						(type default)
@@ -3118,7 +3118,7 @@
 	)
 	(text "filters noise\nput at pin"
 		(exclude_from_sim no)
-		(at 234.696 148.59 0)
+		(at 242.062 152.146 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3453,12 +3453,6 @@
 		(uuid "a8b48098-38aa-4f5b-83b6-08c98a21998b")
 	)
 	(junction
-		(at 250.19 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aaf28768-4704-4b61-baee-ec2dd1444840")
-	)
-	(junction
 		(at 156.21 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3541,6 +3535,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e365ea2c-c539-487a-a275-34bb624ee178")
+	)
+	(junction
+		(at 248.92 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e372df8f-0c02-4878-b0c4-0811d28d998f")
 	)
 	(junction
 		(at 40.64 92.71)
@@ -4040,7 +4040,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 186.69) (xy 162.56 186.69)
+			(xy 160.02 186.69) (xy 161.29 186.69)
 		)
 		(stroke
 			(width 0)
@@ -4110,7 +4110,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 142.24) (xy 250.19 142.24)
+			(xy 246.38 142.24) (xy 248.92 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4400,7 +4400,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 153.67) (xy 259.08 153.67)
+			(xy 248.92 153.67) (xy 259.08 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4540,7 +4540,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 173.99) (xy 161.29 173.99)
+			(xy 149.86 173.99) (xy 160.02 173.99)
 		)
 		(stroke
 			(width 0)
@@ -4720,7 +4720,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 182.88) (xy 161.29 186.69)
+			(xy 160.02 182.88) (xy 160.02 186.69)
 		)
 		(stroke
 			(width 0)
@@ -5270,7 +5270,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 173.99) (xy 161.29 175.26)
+			(xy 160.02 173.99) (xy 160.02 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5290,7 +5290,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 142.24) (xy 250.19 143.51)
+			(xy 248.92 142.24) (xy 248.92 143.51)
 		)
 		(stroke
 			(width 0)
@@ -5397,6 +5397,16 @@
 			(type default)
 		)
 		(uuid "cd847b2d-a143-4b5f-ba1c-179dfd1b0268")
+	)
+	(wire
+		(pts
+			(xy 248.92 142.24) (xy 259.08 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce239fcb-c2cf-4845-8c6e-dcc2af491e0a")
 	)
 	(wire
 		(pts
@@ -5520,7 +5530,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 151.13) (xy 250.19 153.67)
+			(xy 248.92 151.13) (xy 248.92 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5647,16 +5657,6 @@
 			(type default)
 		)
 		(uuid "ea1c4f39-87c4-4dab-b922-9b1144781c86")
-	)
-	(wire
-		(pts
-			(xy 250.19 142.24) (xy 259.08 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec9929ee-9691-4ee0-b332-6eed5e04d2b8")
 	)
 	(wire
 		(pts
@@ -46117,7 +46117,7 @@
 	)
 	(hierarchical_label "CE_N"
 		(shape input)
-		(at 162.56 186.69 0)
+		(at 161.29 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -48188,7 +48188,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 161.29 179.07 0)
+		(at 160.02 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -48199,7 +48199,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d531982-ffb6-4dae-878b-216b8b934384")
 		(property "Reference" "R27"
-			(at 163.83 177.7999 0)
+			(at 162.56 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48210,7 +48210,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 163.83 180.3399 0)
+			(at 162.56 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48221,7 +48221,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 159.512 179.07 90)
+			(at 158.242 179.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48232,7 +48232,7 @@
 			)
 		)
 		(property "Datasheet" "-- mixed values --"
-			(at 161.29 179.07 0)
+			(at 160.02 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48243,7 +48243,7 @@
 			)
 		)
 		(property "Description" "10k resistor"
-			(at 161.29 179.07 0)
+			(at 160.02 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48254,7 +48254,7 @@
 			)
 		)
 		(property "LCSC P/N" "C25804"
-			(at 161.29 179.07 0)
+			(at 160.02 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48265,7 +48265,7 @@
 			)
 		)
 		(property "P/N" "0603WAF1002T5E"
-			(at 161.29 179.07 0)
+			(at 160.02 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51821,7 +51821,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 147.32 0)
+		(at 248.92 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51831,7 +51831,7 @@
 		(dnp no)
 		(uuid "f595b6d9-ed03-4005-94e0-8b72185077ea")
 		(property "Reference" "C126"
-			(at 242.062 145.796 0)
+			(at 240.792 145.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51842,7 +51842,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 242.062 148.336 0)
+			(at 240.792 148.336 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51853,7 +51853,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 251.1552 151.13 0)
+			(at 249.8852 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51864,7 +51864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 147.32 0)
+			(at 248.92 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51875,7 +51875,7 @@
 			)
 		)
 		(property "Description" "100nF, 50V, ±10%, X7R Multilayer Ceramic Capacitor (MLCC), 0603"
-			(at 250.19 147.32 0)
+			(at 248.92 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51886,7 +51886,7 @@
 			)
 		)
 		(property "P/N" "CL10B104KB8NNNC"
-			(at 250.19 147.32 0)
+			(at 248.92 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51897,7 +51897,7 @@
 			)
 		)
 		(property "LCSC P/N" "C1591"
-			(at 250.19 147.32 0)
+			(at 248.92 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
