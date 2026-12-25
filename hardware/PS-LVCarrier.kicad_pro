@@ -546,6 +546,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -798,6 +799,30 @@
           "label": "Digikey P/N",
           "name": "Digikey P/N",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser P/N",
+          "name": "Mouser P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Application Note",
+          "name": "Application Note",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -812,12 +837,20 @@
         "CHG_PG",
         "CHG_CC"
       ],
+      "CHG_I2C": [
+        "SDA",
+        "SCL"
+      ],
       "CTRL_INPUTS": [
         "RETRY",
         "DISABLE1",
         "DISABLE2",
         "SHDN",
         "CASIN"
+      ],
+      "FAN_I2C": [
+        "SDA",
+        "SCL"
       ],
       "FAN_PWM": [
         "FAN_A_PWM",
@@ -854,6 +887,10 @@
       "LV_ADC": [
         "LV_I",
         "LV_V"
+      ],
+      "SENSE_I2C": [
+        "SDA",
+        "SCL"
       ],
       "SPI_DISPLAY": [
         "SCK",
@@ -917,7 +954,7 @@
         "uuid": "9bab2d9d-20f3-40ef-8545-e1299efec47e"
       }
     ],
-    "used_designators": "R69-70,R73-74,R148-157,C119,Q1-2,Q7,Q12,Q21-22,U16",
+    "used_designators": "R1,R7-15,R18-50,R52-53,R58-70,R73-94,R96-115,R144,R148-160,C1-28,C30-44,C46-48,C50-71,C73-87,C118-143,Q1-18,Q20-23,U1-3,U7-10,U16-29,L1,L3-4,#PWR1-3,#PWR5-6,#PWR11-16,#PWR20-28,#PWR31-38,#PWR44,#PWR56,XF6,D1-3,D5,D7-12,D15-18,D20,D22-27,D29-33,D51-61,TP1,TP5,TP17-19,TP22-26,TP37-38,TP42,J1-5,J7-10,J16,J19-20,F1,F5-7,F9-10,IC1-2,IC8,FB3-5",
     "variants": []
   },
   "sheets": [
@@ -931,27 +968,27 @@
     ],
     [
       "15e3b499-3ceb-4c72-9f2a-c661f540a4fa",
-      "Ideal Diode3"
-    ],
-    [
-      "c888a9a9-0ddd-42e2-8e5d-352ceb8a36a1",
       "Ideal Diode1"
     ],
     [
+      "c888a9a9-0ddd-42e2-8e5d-352ceb8a36a1",
+      "Ideal Diode2"
+    ],
+    [
       "ce9f4f06-8ff2-4cb3-b7ef-8da2e2438bff",
-      "CC Buck"
+      "Supp Buck-Boost Charger"
     ],
     [
-      "791225fd-e7ed-4090-89ba-df28683bf721",
-      "Ideal Diode4"
+      "531129db-3e7f-4e87-8c60-b76c72ccb8d4",
+      "PS Input"
     ],
     [
-      "37ef47ed-2aee-4ae2-b946-13f1b7a76e72",
+      "efc07485-b190-45dd-b419-55916e8e1c0c",
       "Voltage + Current Sense"
     ],
     [
-      "85de105f-0d3a-47c9-b24a-66aeb10ffd65",
-      "LVD"
+      "0671ce40-de57-431f-a224-27c71c85ea03",
+      "Voltage + Current Sense1"
     ],
     [
       "4f26e4eb-a337-4f9d-865d-e2c0801c36ac",
@@ -970,36 +1007,20 @@
       "Voltage + Current Sense"
     ],
     [
-      "1bb70e84-a5b9-4a48-ae28-663d6ef6e6b1",
-      "Main Diode ORs"
+      "86371160-ee07-4173-b661-09adc6b94509",
+      "PowerProtection"
     ],
     [
-      "bd3ef4e4-be4c-4e19-b708-c18b91777ade",
-      "Ideal Diode1"
+      "536ff794-119f-4add-ab08-7617f76c0b4a",
+      "Voltage + Current Sense1"
     ],
     [
-      "231845f0-5faa-4347-bc41-8b8274bbb8f2",
-      "Ideal Diode2"
-    ],
-    [
-      "837a595b-3bd6-4648-b184-e07b739d0f14",
-      "Ideal Diode3"
+      "033e6be2-fdc2-44e5-9393-a284abd56597",
+      "LV Enable"
     ],
     [
       "10a2a81d-fff8-4091-b6ef-9685e4bd9514",
       "Ouput"
-    ],
-    [
-      "959637e3-f295-4dc3-9c67-5907520a3ac8",
-      "Ideal Diode"
-    ],
-    [
-      "a12cc91e-7ffe-4aca-bb00-a063147b4e50",
-      "Voltage + Current Sense"
-    ],
-    [
-      "9636b808-6e99-4ebf-a7a1-b775053b50cb",
-      "HSS"
     ],
     [
       "194a8848-c0d2-44dd-9e5b-1946509490d6",
@@ -1036,6 +1057,14 @@
     [
       "c80fe6c5-b923-4173-8d33-35473e82446d",
       "Power Mux"
+    ],
+    [
+      "edafaaec-a605-420b-930a-20480c46f26d",
+      "Voltage + Current Sense1"
+    ],
+    [
+      "9636b808-6e99-4ebf-a7a1-b775053b50cb",
+      "HSS"
     ]
   ],
   "text_variables": {},

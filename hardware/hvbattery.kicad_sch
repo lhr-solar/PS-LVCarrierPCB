@@ -157,125 +157,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
-	(text "HV input protection + sensing\n"
+	(text "HV input sensing\n"
 		(exclude_from_sim no)
-		(at 62.484 72.136 0)
+		(at 52.832 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -283,9 +168,9 @@
 		)
 		(uuid "78ea5b00-9268-4006-afc9-14a58979eb6a")
 	)
-	(text "HV vicor + sensing"
+	(text "HV DCDC + sensing"
 		(exclude_from_sim no)
-		(at 125.476 73.152 0)
+		(at 131.826 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -295,17 +180,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 81.28) (xy 87.63 80.01)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-		)
-		(uuid "0f2e7810-2737-4569-b3ad-f1660190f9cd")
-	)
-	(wire
-		(pts
-			(xy 163.83 58.42) (xy 168.91 58.42)
+			(xy 168.91 63.5) (xy 173.99 63.5)
 		)
 		(stroke
 			(width 0)
@@ -315,27 +190,47 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 68.58) (xy 149.86 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c1d0b12-3823-4911-ad86-3102a857286c")
-	)
-	(wire
-		(pts
-			(xy 82.55 58.42) (xy 105.41 58.42)
+			(xy 73.66 60.96) (xy 111.76 60.96)
 		)
 		(stroke
 			(width 0.381)
 			(type default)
 		)
-		(uuid "30f3b771-fb7f-40b6-85f3-2fa5119b07f3")
+		(uuid "1da9ad4f-8499-4aa6-a993-f65ed0c190f4")
 	)
 	(wire
 		(pts
-			(xy 146.05 80.01) (xy 151.13 80.01)
+			(xy 78.74 81.28) (xy 78.74 82.55)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "1f093004-4319-4a65-8d1d-be4aafdd3b4b")
+	)
+	(wire
+		(pts
+			(xy 157.48 81.28) (xy 157.48 82.55)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "31e3a522-bb3a-4f0c-8c78-b5e92f99dfaf")
+	)
+	(wire
+		(pts
+			(xy 31.75 60.96) (xy 34.29 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a941e39-ef94-41a4-b08c-fa5b100d8820")
+	)
+	(wire
+		(pts
+			(xy 152.4 81.28) (xy 157.48 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -345,27 +240,27 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 81.28) (xy 151.13 80.01)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-		)
-		(uuid "515cf494-9904-4af8-a43d-a8da3ee32996")
-	)
-	(wire
-		(pts
-			(xy 82.55 66.04) (xy 85.09 66.04)
+			(xy 31.75 57.15) (xy 31.75 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5dba5041-75ec-4326-940b-b49f2b864d36")
+		(uuid "531034ea-2a60-47d7-a986-c2059bd698c5")
 	)
 	(wire
 		(pts
-			(xy 100.33 80.01) (xy 105.41 80.01)
+			(xy 109.22 72.39) (xy 111.76 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b80db16-e2ff-4edc-b1b2-f5fc94bcc712")
+	)
+	(wire
+		(pts
+			(xy 106.68 81.28) (xy 111.76 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -375,7 +270,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 80.01) (xy 82.55 80.01)
+			(xy 78.74 81.28) (xy 73.66 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -385,37 +280,27 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 66.04) (xy 149.86 66.04)
+			(xy 29.21 81.28) (xy 29.21 82.55)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "84c617cd-9ed9-42ac-9454-859e42bef18b")
+	)
+	(wire
+		(pts
+			(xy 109.22 69.85) (xy 111.76 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9413c061-912f-4e32-9057-00d36175029f")
+		(uuid "9d951f04-b9b5-4e3d-bf32-315e8f1f6fe9")
 	)
 	(wire
 		(pts
-			(xy 100.33 80.01) (xy 100.33 81.28)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-		)
-		(uuid "9d15d9be-ea75-4da4-9f30-9652a620a801")
-	)
-	(wire
-		(pts
-			(xy 38.1 81.28) (xy 38.1 80.01)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-		)
-		(uuid "aa4daa49-15e8-4b0e-ac44-3d96184f4478")
-	)
-	(wire
-		(pts
-			(xy 146.05 58.42) (xy 156.21 58.42)
+			(xy 152.4 63.5) (xy 161.29 63.5)
 		)
 		(stroke
 			(width 0)
@@ -423,19 +308,29 @@
 		)
 		(uuid "b1426bb6-429f-4d9b-b7e7-16eb2747a984")
 	)
-	(bus
+	(wire
 		(pts
-			(xy 82.55 63.5) (xy 85.09 63.5)
+			(xy 31.75 58.42) (xy 34.29 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5921bb1-4a93-4d1b-80f0-72765d1de436")
+		(uuid "b4ab22fa-7cef-4a5f-aa1f-ff734021e35c")
 	)
 	(wire
 		(pts
-			(xy 38.1 80.01) (xy 43.18 80.01)
+			(xy 109.22 58.42) (xy 111.76 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf67e2c3-08fb-427d-8288-5cf9a2aaade4")
+	)
+	(wire
+		(pts
+			(xy 29.21 81.28) (xy 34.29 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -445,17 +340,37 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 55.88) (xy 149.86 55.88)
+			(xy 152.4 72.39) (xy 156.21 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e99a9389-5fdd-43ad-a282-063473d91235")
+		(uuid "d41abf1c-c088-4b85-a576-f921d5d6759c")
+	)
+	(wire
+		(pts
+			(xy 106.68 81.28) (xy 106.68 82.55)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+		)
+		(uuid "e7187ef9-82af-4db9-9843-8e1f4d47b7bd")
+	)
+	(wire
+		(pts
+			(xy 109.22 58.42) (xy 109.22 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e5732e-8961-41ce-aca9-11e5e4746de7")
 	)
 	(bus
 		(pts
-			(xy 146.05 63.5) (xy 149.86 63.5)
+			(xy 152.4 69.85) (xy 156.21 69.85)
 		)
 		(stroke
 			(width 0)
@@ -463,9 +378,20 @@
 		)
 		(uuid "f0f46645-a9f2-433b-9d6a-9b93c41e1eda")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 31.75 57.15 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "031fafb9-7628-4270-a1b3-581f5ed9f6fa")
+	)
 	(hierarchical_label "HV_12V_FUSED"
 		(shape output)
-		(at 168.91 58.42 0)
+		(at 173.99 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -474,153 +400,119 @@
 		)
 		(uuid "0c03fcae-c89b-4726-8ce8-5f55ee14e2a1")
 	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 157.48 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "27ac77ec-b119-41d5-91b5-77ed8f8256f4")
+	)
+	(hierarchical_label "SENSE_I2C{SDA SCL}"
+		(shape bidirectional)
+		(at 156.21 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b1033a8-e589-4693-94c9-93fc77c489f1")
+	)
 	(hierarchical_label "HV_DCDC_TEMP"
-		(shape output)
-		(at 149.86 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "27d71f6a-fa91-4c46-bcb4-9e3d1da57ced")
-	)
-	(hierarchical_label "VS"
 		(shape input)
-		(at 149.86 55.88 0)
+		(at 109.22 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "6795d110-7abe-450c-ad72-72b803c6ad92")
+		(uuid "7e857b44-0ac1-4473-8118-93cf6a41a203")
 	)
-	(hierarchical_label "HV_IN_VFAULT"
+	(hierarchical_label "HV_SENSE_INT"
 		(shape output)
-		(at 85.09 66.04 0)
+		(at 156.21 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "74ce8c96-8d8c-465d-b817-05749d39d235")
+		(uuid "a152d9a2-29fe-443a-9532-b7a076ca5586")
 	)
-	(hierarchical_label "{HV_OUT_ADC}"
-		(shape output)
-		(at 149.86 63.5 0)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 109.22 57.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b143acbb-a476-4678-b02e-139a1375a682")
+		(uuid "a829b9b9-bfa3-42b4-a710-08c3c64fe469")
+	)
+	(hierarchical_label "HV_GND"
+		(shape passive)
+		(at 29.21 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b789bfad-a85f-4b6b-adc4-94a76de900fd")
+	)
+	(hierarchical_label "HV_IN"
+		(shape input)
+		(at 31.75 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d85b0079-1f48-4247-bb89-222fda069574")
+	)
+	(hierarchical_label "LV_GND"
+		(shape passive)
+		(at 78.74 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d88aa871-e2db-48ed-b957-ef85d2e4a299")
 	)
 	(hierarchical_label "HV_DCDC_EN"
 		(shape input)
-		(at 149.86 68.58 0)
+		(at 109.22 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ec7aee33-52ef-4d85-990d-dfa6d4a1417b")
 	)
-	(hierarchical_label "{HV_IN_ADC}"
-		(shape output)
-		(at 85.09 63.5 0)
+	(hierarchical_label "HV_GND"
+		(shape passive)
+		(at 106.68 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "f280fb13-0689-4328-a847-4744ef1c057f")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 100.33 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1928c811-4210-4c89-a65b-69a66add798a")
-		(property "Reference" "#PWR018"
-			(at 100.33 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HV_GND"
-			(at 100.33 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72c152c3-edbc-447a-b6b3-29fcb18ccd0a")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "f1587bd7-68fd-40fa-8c1d-16476c116ea1")
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 160.02 58.42 90)
+		(at 165.1 63.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -631,7 +523,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e962206-81d6-44a7-a982-56b707cba9b0")
 		(property "Reference" "F3"
-			(at 160.02 52.07 90)
+			(at 165.1 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -641,7 +533,7 @@
 			)
 		)
 		(property "Value" "TBD"
-			(at 160.02 54.61 90)
+			(at 165.1 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -651,7 +543,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Power:Fuse-3557-2"
-			(at 160.02 60.198 90)
+			(at 165.1 65.278 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -662,7 +554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 58.42 0)
+			(at 165.1 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -673,7 +565,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 160.02 58.42 0)
+			(at 165.1 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -684,7 +576,7 @@
 			)
 		)
 		(property "LCSC P/N" "C352820"
-			(at 160.02 58.42 90)
+			(at 165.1 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -695,7 +587,7 @@
 			)
 		)
 		(property "P/N" "3557-2"
-			(at 160.02 58.42 90)
+			(at 165.1 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -706,10 +598,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e57be3a7-6978-4691-8c30-3736c1de4388")
+			(uuid "4a85b77b-90a7-4e9c-8e42-9d5f3739ae9e")
 		)
 		(pin "1"
-			(uuid "902b3095-ae95-48c5-b95e-47f09408f7e6")
+			(uuid "d6a4ad12-4ce2-4355-8b8d-284ad15ba1f2")
 		)
 		(instances
 			(project "PS-LVCarrier"
@@ -720,245 +612,9 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 87.63 81.28 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4143334f-96f0-4f2b-9614-a38e9c74dc62")
-		(property "Reference" "#PWR017"
-			(at 87.63 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LV_GND"
-			(at 87.63 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c3056cbc-068a-4896-a72b-edfb3fcb27e2")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 38.1 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ec0d52d-573f-4def-8d33-f8b28b614592")
-		(property "Reference" "#PWR016"
-			(at 38.1 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HV_GND"
-			(at 38.1 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d2c7b2af-82a3-4ed6-a48d-5168147e4eaa")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 151.13 81.28 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9733375e-8d44-4231-be2b-9b9fbb745334")
-		(property "Reference" "#PWR019"
-			(at 151.13 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LV_GND"
-			(at 151.13 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 151.13 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad22ef96-6bb7-4350-b81e-7f48a245f03f")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(sheet
-		(at 43.18 52.07)
-		(size 39.37 33.02)
+		(at 34.29 52.07)
+		(size 39.37 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -973,7 +629,7 @@
 		)
 		(uuid "22cc1fb0-4176-4c01-b88e-6af93ab0f3a2")
 		(property "Sheetname" "HV Input"
-			(at 43.18 51.2441 0)
+			(at 34.29 51.2441 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -984,7 +640,7 @@
 			)
 		)
 		(property "Sheetfile" "HV_protection.kicad_sch"
-			(at 43.18 85.7889 0)
+			(at 34.29 87.0589 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -995,8 +651,8 @@
 			)
 		)
 		(pin "HV_GND" passive
-			(at 43.18 80.01 180)
-			(uuid "41b8ea3d-bbd1-473c-a4be-9820c7ab0dc9")
+			(at 34.29 81.28 180)
+			(uuid "86200fdc-60a9-4ba7-948e-ac02f926c891")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1004,19 +660,9 @@
 				(justify left)
 			)
 		)
-		(pin "HV_OUT" output
-			(at 82.55 58.42 0)
-			(uuid "9a33fc7f-e12b-4207-875b-b2f41f2d56e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "LV_GND" passive
-			(at 82.55 80.01 0)
-			(uuid "7e57ed22-5f7f-4ec0-bd25-6492aa8fefdd")
+			(at 73.66 81.28 0)
+			(uuid "02c6f770-e4aa-474c-89d3-7d4ca39f417f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1024,9 +670,29 @@
 				(justify right)
 			)
 		)
-		(pin "HV_IN_VFAULT" input
-			(at 82.55 66.04 0)
-			(uuid "b4b3d9b3-e2ee-4f57-8f15-7c7aeaa16caf")
+		(pin "3.3V" input
+			(at 34.29 58.42 180)
+			(uuid "04851f29-e927-4c56-8dfa-5bfc287cd843")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SENSE_IN" input
+			(at 34.29 60.96 180)
+			(uuid "b748508c-8f57-4a71-a24a-8b10b654d809")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SENSE_OUT" input
+			(at 73.66 60.96 0)
+			(uuid "77b9e4ab-1a09-4025-8fcb-9be1255a3590")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1034,9 +700,69 @@
 				(justify right)
 			)
 		)
-		(pin "{HV_IN_ADC}" output
-			(at 82.55 63.5 0)
-			(uuid "d401ca28-90c4-4b2a-8c26-59d260a36b72")
+		(pin "CLKIN" input
+			(at 34.29 68.58 180)
+			(uuid "f0713dce-6d2e-43a7-ba75-7d11f38a5337")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS" input
+			(at 34.29 71.12 180)
+			(uuid "29d3c800-b7c4-4056-b083-fd44124f8ad9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIN" input
+			(at 34.29 73.66 180)
+			(uuid "9f376734-e0bf-415f-b075-1f2098083133")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCLK" input
+			(at 34.29 76.2 180)
+			(uuid "b5a06736-5168-48fd-abb1-d035c04ae4aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SYNC{slash}RESET" input
+			(at 34.29 66.04 180)
+			(uuid "2fd7a6fc-f535-47cf-b90d-65e37803b52a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DOUT" output
+			(at 73.66 71.12 0)
+			(uuid "e9b94664-2e28-40cd-9fc3-85f5e5e3a738")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRDY" output
+			(at 73.66 73.66 0)
+			(uuid "244035b5-a3a1-41e8-8841-85e52b8f246c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1053,8 +779,8 @@
 		)
 	)
 	(sheet
-		(at 105.41 52.07)
-		(size 40.64 33.02)
+		(at 111.76 52.07)
+		(size 40.64 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1069,7 +795,7 @@
 		)
 		(uuid "a57b6f22-cd56-4351-a5e4-2e9e02d85251")
 		(property "Sheetname" "HV -> 12V"
-			(at 105.41 51.2441 0)
+			(at 111.76 51.2441 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1080,7 +806,7 @@
 			)
 		)
 		(property "Sheetfile" "HV_converter.kicad_sch"
-			(at 105.41 85.7889 0)
+			(at 111.76 87.0589 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1090,9 +816,9 @@
 				(justify left top)
 			)
 		)
-		(pin "HV_GND" input
-			(at 105.41 80.01 180)
-			(uuid "66580bba-67fb-4e9c-9ca6-68e31e71987e")
+		(pin "HV_GND" passive
+			(at 111.76 81.28 180)
+			(uuid "1e613d76-c33d-4f6b-85d2-ab8814bbb424")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1101,8 +827,8 @@
 			)
 		)
 		(pin "HV_IN" input
-			(at 105.41 58.42 180)
-			(uuid "8c6eefda-c39a-4bfc-8ae7-a5b2b600b38f")
+			(at 111.76 60.96 180)
+			(uuid "6fa30a03-4949-4ec6-bafe-70e10777a63e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1110,39 +836,19 @@
 				(justify left)
 			)
 		)
-		(pin "HV_DCDC_TEMP" output
-			(at 146.05 66.04 0)
-			(uuid "0ab49729-4107-4ff7-9a91-b9f0ac3edc61")
+		(pin "HV_DCDC_TEMP" input
+			(at 111.76 69.85 180)
+			(uuid "2f8ed5cf-b077-42ff-b769-5be6f27fffa6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(pin "LV_GND" input
-			(at 146.05 80.01 0)
-			(uuid "7db14392-0306-4577-b40d-8d9b4b1febc5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "HV_24V_OUT" output
-			(at 146.05 58.42 0)
-			(uuid "6a964dce-d7be-4e5a-8206-59d69389622c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "{HV_OUT_ADC}" input
-			(at 146.05 63.5 0)
-			(uuid "85fbc96f-0df6-464c-8036-484e05de6b32")
+		(pin "LV_GND" passive
+			(at 152.4 81.28 0)
+			(uuid "9fdf8032-9309-44ce-a872-8adccc2d7d5d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1151,8 +857,28 @@
 			)
 		)
 		(pin "HV_DCDC_EN" input
-			(at 146.05 68.58 0)
-			(uuid "53cd73b5-6c0c-49ee-9fda-6de22cf752c8")
+			(at 111.76 72.39 180)
+			(uuid "8c8095d2-b867-4b13-a04d-69742aaeb3c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3.3V" input
+			(at 111.76 58.42 180)
+			(uuid "99d6742d-772e-4b97-9dc4-8d892679cf6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HV_OUT" output
+			(at 152.4 63.5 0)
+			(uuid "4eac492a-cfad-40ed-8b81-43d677d1c412")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1160,9 +886,19 @@
 				(justify right)
 			)
 		)
-		(pin "VS" input
-			(at 146.05 55.88 0)
-			(uuid "2652713a-9434-47a4-a760-b3cb08284cbe")
+		(pin "SENSE_I2C{SDA SCL}" bidirectional
+			(at 152.4 69.85 0)
+			(uuid "4146a070-694c-4bef-9559-041913d1eefb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HV_SENSE_INT" output
+			(at 152.4 72.39 0)
+			(uuid "45afdf26-84dd-4008-8abc-63d686e75277")
 			(effects
 				(font
 					(size 1.27 1.27)
