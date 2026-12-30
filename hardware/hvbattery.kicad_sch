@@ -160,7 +160,7 @@
 	)
 	(text "HV input sensing\n"
 		(exclude_from_sim no)
-		(at 52.832 55.88 0)
+		(at 51.562 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -190,7 +190,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 60.96) (xy 111.76 60.96)
+			(xy 72.39 60.96) (xy 111.76 60.96)
 		)
 		(stroke
 			(width 0.381)
@@ -200,7 +200,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 81.28) (xy 78.74 82.55)
+			(xy 77.47 81.28) (xy 77.47 82.55)
 		)
 		(stroke
 			(width 0.381)
@@ -220,7 +220,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 60.96) (xy 34.29 60.96)
+			(xy 30.48 60.96) (xy 33.02 60.96)
 		)
 		(stroke
 			(width 0)
@@ -240,7 +240,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 57.15) (xy 31.75 58.42)
+			(xy 30.48 57.15) (xy 30.48 58.42)
 		)
 		(stroke
 			(width 0)
@@ -270,7 +270,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 81.28) (xy 73.66 81.28)
+			(xy 77.47 81.28) (xy 72.39 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -280,7 +280,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 81.28) (xy 29.21 82.55)
+			(xy 27.94 81.28) (xy 27.94 82.55)
 		)
 		(stroke
 			(width 0.381)
@@ -310,7 +310,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 58.42) (xy 34.29 58.42)
+			(xy 30.48 58.42) (xy 33.02 58.42)
 		)
 		(stroke
 			(width 0)
@@ -330,7 +330,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 81.28) (xy 34.29 81.28)
+			(xy 27.94 81.28) (xy 33.02 81.28)
 		)
 		(stroke
 			(width 0.381)
@@ -347,6 +347,16 @@
 			(type default)
 		)
 		(uuid "d41abf1c-c088-4b85-a576-f921d5d6759c")
+	)
+	(bus
+		(pts
+			(xy 72.39 72.39) (xy 74.93 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6528d10-2c59-42d6-b93b-fb1836f09455")
 	)
 	(wire
 		(pts
@@ -380,7 +390,7 @@
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 31.75 57.15 90)
+		(at 30.48 57.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -411,7 +421,7 @@
 		)
 		(uuid "27ac77ec-b119-41d5-91b5-77ed8f8256f4")
 	)
-	(hierarchical_label "SENSE_I2C{SDA SCL}"
+	(hierarchical_label "SENSE{I2C}"
 		(shape bidirectional)
 		(at 156.21 69.85 0)
 		(effects
@@ -420,7 +430,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4b1033a8-e589-4693-94c9-93fc77c489f1")
+		(uuid "5ae38227-7a0b-45f9-8bcf-6e4fc1bc8c23")
 	)
 	(hierarchical_label "HV_DCDC_TEMP"
 		(shape input)
@@ -457,7 +467,7 @@
 	)
 	(hierarchical_label "HV_GND"
 		(shape passive)
-		(at 29.21 82.55 270)
+		(at 27.94 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -468,7 +478,7 @@
 	)
 	(hierarchical_label "HV_IN"
 		(shape input)
-		(at 31.75 60.96 180)
+		(at 30.48 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -479,7 +489,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
-		(at 78.74 82.55 270)
+		(at 77.47 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -487,6 +497,17 @@
 			(justify right)
 		)
 		(uuid "d88aa871-e2db-48ed-b957-ef85d2e4a299")
+	)
+	(hierarchical_label "{HV_IN_SNS}"
+		(shape bidirectional)
+		(at 74.93 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da83ed3f-e682-41f6-b347-2d82ab5e5b94")
 	)
 	(hierarchical_label "HV_DCDC_EN"
 		(shape input)
@@ -597,6 +618,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 165.1 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4a85b77b-90a7-4e9c-8e42-9d5f3739ae9e")
 		)
@@ -613,7 +744,7 @@
 		)
 	)
 	(sheet
-		(at 34.29 52.07)
+		(at 33.02 52.07)
 		(size 39.37 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -629,7 +760,7 @@
 		)
 		(uuid "22cc1fb0-4176-4c01-b88e-6af93ab0f3a2")
 		(property "Sheetname" "HV Input"
-			(at 34.29 51.2441 0)
+			(at 33.02 51.2441 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -640,7 +771,7 @@
 			)
 		)
 		(property "Sheetfile" "HV_protection.kicad_sch"
-			(at 34.29 87.0589 0)
+			(at 33.02 87.0589 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -651,7 +782,7 @@
 			)
 		)
 		(pin "HV_GND" passive
-			(at 34.29 81.28 180)
+			(at 33.02 81.28 180)
 			(uuid "86200fdc-60a9-4ba7-948e-ac02f926c891")
 			(effects
 				(font
@@ -661,7 +792,7 @@
 			)
 		)
 		(pin "LV_GND" passive
-			(at 73.66 81.28 0)
+			(at 72.39 81.28 0)
 			(uuid "02c6f770-e4aa-474c-89d3-7d4ca39f417f")
 			(effects
 				(font
@@ -671,7 +802,7 @@
 			)
 		)
 		(pin "3.3V" input
-			(at 34.29 58.42 180)
+			(at 33.02 58.42 180)
 			(uuid "04851f29-e927-4c56-8dfa-5bfc287cd843")
 			(effects
 				(font
@@ -681,7 +812,7 @@
 			)
 		)
 		(pin "SENSE_IN" input
-			(at 34.29 60.96 180)
+			(at 33.02 60.96 180)
 			(uuid "b748508c-8f57-4a71-a24a-8b10b654d809")
 			(effects
 				(font
@@ -691,7 +822,7 @@
 			)
 		)
 		(pin "SENSE_OUT" input
-			(at 73.66 60.96 0)
+			(at 72.39 60.96 0)
 			(uuid "77b9e4ab-1a09-4025-8fcb-9be1255a3590")
 			(effects
 				(font
@@ -700,69 +831,9 @@
 				(justify right)
 			)
 		)
-		(pin "CLKIN" input
-			(at 34.29 68.58 180)
-			(uuid "f0713dce-6d2e-43a7-ba75-7d11f38a5337")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CS" input
-			(at 34.29 71.12 180)
-			(uuid "29d3c800-b7c4-4056-b083-fd44124f8ad9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIN" input
-			(at 34.29 73.66 180)
-			(uuid "9f376734-e0bf-415f-b075-1f2098083133")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCLK" input
-			(at 34.29 76.2 180)
-			(uuid "b5a06736-5168-48fd-abb1-d035c04ae4aa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SYNC{slash}RESET" input
-			(at 34.29 66.04 180)
-			(uuid "2fd7a6fc-f535-47cf-b90d-65e37803b52a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DOUT" output
-			(at 73.66 71.12 0)
-			(uuid "e9b94664-2e28-40cd-9fc3-85f5e5e3a738")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DRDY" output
-			(at 73.66 73.66 0)
-			(uuid "244035b5-a3a1-41e8-8841-85e52b8f246c")
+		(pin "{HV_IN_SNS}" bidirectional
+			(at 72.39 72.39 0)
+			(uuid "ef972b2c-21d0-419b-aec6-353d164d9cf5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -886,9 +957,9 @@
 				(justify right)
 			)
 		)
-		(pin "SENSE_I2C{SDA SCL}" bidirectional
-			(at 152.4 69.85 0)
-			(uuid "4146a070-694c-4bef-9559-041913d1eefb")
+		(pin "HV_SENSE_INT" output
+			(at 152.4 72.39 0)
+			(uuid "45afdf26-84dd-4008-8abc-63d686e75277")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -896,9 +967,9 @@
 				(justify right)
 			)
 		)
-		(pin "HV_SENSE_INT" output
-			(at 152.4 72.39 0)
-			(uuid "45afdf26-84dd-4008-8abc-63d686e75277")
+		(pin "SENSE{I2C}" bidirectional
+			(at 152.4 69.85 0)
+			(uuid "ec4798d5-083f-45cf-a4b7-e0308287c2de")
 			(effects
 				(font
 					(size 1.27 1.27)

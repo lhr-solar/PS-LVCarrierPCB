@@ -2023,7 +2023,7 @@
 	)
 	(rectangle
 		(start 158.75 24.13)
-		(end 273.05 90.17)
+		(end 273.05 91.44)
 		(stroke
 			(width 0)
 			(type solid)
@@ -2035,7 +2035,7 @@
 	)
 	(rectangle
 		(start 24.13 24.13)
-		(end 152.4 90.17)
+		(end 152.4 91.44)
 		(stroke
 			(width 0.508)
 			(type dot)
@@ -2058,8 +2058,8 @@
 		(uuid "569756a9-bb0a-4d1e-a5bd-3d875a78ac71")
 	)
 	(rectangle
-		(start 177.8 101.6)
-		(end 278.13 158.75)
+		(start 177.8 102.87)
+		(end 278.13 160.02)
 		(stroke
 			(width 0)
 			(type default)
@@ -2071,7 +2071,7 @@
 	)
 	(rectangle
 		(start 19.05 19.05)
-		(end 278.13 95.25)
+		(end 278.13 96.52)
 		(stroke
 			(width 0)
 			(type default)
@@ -2095,7 +2095,7 @@
 	)
 	(text "filters noise\nput at pin"
 		(exclude_from_sim no)
-		(at 44.704 165.354 0)
+		(at 40.894 165.354 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2125,7 +2125,7 @@
 	)
 	(text "10k NTC"
 		(exclude_from_sim no)
-		(at 60.96 162.814 0)
+		(at 57.15 162.814 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2187,7 +2187,7 @@
 	)
 	(text "Testpoints"
 		(exclude_from_sim no)
-		(at 186.182 105.664 0)
+		(at 184.15 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2229,7 +2229,7 @@
 	)
 	(text "Indicator LEDs\n"
 		(exclude_from_sim no)
-		(at 235.204 105.664 0)
+		(at 235.204 106.934 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2239,7 +2239,7 @@
 	)
 	(text "C1: 68uF/200V ESR<0.7Ω\nC2: 1uF/1206 ceramic capacitor\nC3: 10uF tantalum capacitor "
 		(exclude_from_sim no)
-		(at 94.742 71.12 0)
+		(at 97.536 62.992 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2247,9 +2247,9 @@
 		)
 		(uuid "e0f00fdc-0b9f-48fc-bd7a-6f49f8e619ee")
 	)
-	(text "Trim down: R52 = 12k*(14.5-2.5)/(15-14.5)-56k = 232k.\nR52 1%; between TRIM and +SENSE"
+	(text "Trim down: R52 = 12k*(14.5-2.5)/(15-14.5)-56k = 232k.\n"
 		(exclude_from_sim no)
-		(at 28.702 85.598 0)
+		(at 25.146 81.026 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2270,34 +2270,13 @@
 	)
 	(text "place near DCDC\nbaseplate"
 		(exclude_from_sim no)
-		(at 64.262 174.244 0)
+		(at 60.452 174.244 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "e5b27251-b2d9-4da5-9b8c-585bd5af0623")
-	)
-	(text "Cin: 68uF, 200V, ESR <0.7 ohm (Cincon app note).\nPack 80-128V; 128/200 = 64%; E = 0.56J at 128V.\nAt 90% eff: Iin = 58/(0.9*80) = 0.81A at min HV.\nLoss = 6.44W at 58W; check inrush and transients."
-		(exclude_from_sim no)
-		(at 28.448 77.724 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ee5cc8f6-a5ca-4a15-a862-5bed4d37269e")
-	)
-	(text "add indicator led math to all"
-		(exclude_from_sim no)
-		(at 247.142 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f523cc3c-e2d9-4bd4-b87e-44cffc1d9b78")
 	)
 	(junction
 		(at 127 55.88)
@@ -2336,10 +2315,22 @@
 		(uuid "495a6cdc-9304-4505-8bd3-6bc671d9e8e7")
 	)
 	(junction
+		(at 50.8 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ae92cbe-0f52-4ee1-a76a-22320668fae1")
+	)
+	(junction
 		(at 123.19 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64888dfb-2b2a-4c98-ac18-2c86b8abfed2")
+	)
+	(junction
+		(at 63.5 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c9996c6-37a4-4fe5-bfde-0c3b419089b1")
 	)
 	(junction
 		(at 127 40.64)
@@ -2358,12 +2349,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78eaed8e-19d4-4969-8f41-af88c86544a7")
-	)
-	(junction
-		(at 54.61 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a7ef206-9fa5-4b78-973b-d14612e6ec89")
 	)
 	(junction
 		(at 52.07 52.07)
@@ -2427,7 +2412,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 125.73) (xy 196.85 128.27)
+			(xy 196.85 127) (xy 196.85 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2577,7 +2562,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 138.43) (xy 196.85 139.7)
+			(xy 196.85 139.7) (xy 196.85 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2637,7 +2622,7 @@
 	)
 	(polyline
 		(pts
-			(xy 224.79 101.6) (xy 224.79 158.75)
+			(xy 224.79 102.87) (xy 224.79 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2647,7 +2632,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 165.1) (xy 57.15 165.1)
+			(xy 50.8 165.1) (xy 63.5 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2677,7 +2662,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 123.19) (xy 233.68 124.46)
+			(xy 246.38 124.46) (xy 246.38 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2737,7 +2722,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 152.4) (xy 54.61 154.94)
+			(xy 50.8 152.4) (xy 50.8 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2747,7 +2732,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 172.72) (xy 54.61 175.26)
+			(xy 50.8 172.72) (xy 50.8 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2764,6 +2749,16 @@
 			(type default)
 		)
 		(uuid "b1435b88-7222-4545-a16a-07edd6a3a672")
+	)
+	(wire
+		(pts
+			(xy 63.5 165.1) (xy 67.31 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b95352c6-2530-4294-9e78-367f56b1b30b")
 	)
 	(wire
 		(pts
@@ -2787,7 +2782,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 162.56) (xy 54.61 165.1)
+			(xy 50.8 162.56) (xy 50.8 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2897,6 +2892,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 162.56) (xy 63.5 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a4e675-766f-4472-904a-56cd37701316")
+	)
+	(wire
+		(pts
 			(xy 137.16 40.64) (xy 137.16 43.18)
 		)
 		(stroke
@@ -2927,7 +2932,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 167.64) (xy 54.61 165.1)
+			(xy 50.8 167.64) (xy 50.8 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2986,7 +2991,7 @@
 		(uuid "fb9cb6f6-784f-448b-a0de-024225d2af5d")
 	)
 	(image
-		(at 49.53 67.31)
+		(at 48.26 74.93)
 		(scale 1.66408)
 		(uuid "0dea5565-74b2-4a9b-9eb9-5fb0332bbeff")
 		(data "iVBORw0KGgoAAAANSUhEUgAAATYAAAA3CAYAAACGl2a4AAAABHNCSVQICAgIfAhkiAAAHAdJREFU"
@@ -4239,7 +4244,7 @@
 		)
 	)
 	(image
-		(at 64.77 104.14)
+		(at 64.77 105.41)
 		(scale 0.901921)
 		(uuid "90df8d9f-99e3-4247-8b16-23202154a30c")
 		(data "iVBORw0KGgoAAAANSUhEUgAABKQAAADgCAYAAAA9pb65AAAABHNCSVQICAgIfAhkiAAAIABJREFU"
@@ -4856,8 +4861,8 @@
 		)
 	)
 	(image
-		(at 135.89 109.22)
-		(scale 1.40436)
+		(at 129.54 78.74)
+		(scale 1.3163)
 		(uuid "d53cb411-3140-412f-8321-e94bd9baa6c3")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAZMAAADbCAYAAACoYHzUAAAABHNCSVQICAgIfAhkiAAAIABJREFU"
 			"eJzs3Xd4FNX6wPHvbE2vIITQSxKK9JpLlSJFmgTpAglSFFAsgFzEhij8EBXlAqIIoldpIggKFog0"
@@ -5220,7 +5225,7 @@
 		(cells
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 19.05 113.03 0)
+				(at 20.32 114.3 0)
 				(size 6.35 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5237,7 +5242,7 @@
 			)
 			(table_cell "OV"
 				(exclude_from_sim no)
-				(at 25.4 113.03 0)
+				(at 26.67 114.3 0)
 				(size 10.16 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5254,7 +5259,7 @@
 			)
 			(table_cell "OC"
 				(exclude_from_sim no)
-				(at 35.56 113.03 0)
+				(at 36.83 114.3 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5271,7 +5276,7 @@
 			)
 			(table_cell "Min"
 				(exclude_from_sim no)
-				(at 19.05 115.57 0)
+				(at 20.32 116.84 0)
 				(size 6.35 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5288,7 +5293,7 @@
 			)
 			(table_cell "16.675V"
 				(exclude_from_sim no)
-				(at 25.4 115.57 0)
+				(at 26.67 116.84 0)
 				(size 10.16 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5305,7 +5310,7 @@
 			)
 			(table_cell "4.4A"
 				(exclude_from_sim no)
-				(at 35.56 115.57 0)
+				(at 36.83 116.84 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5322,7 +5327,7 @@
 			)
 			(table_cell "Typ"
 				(exclude_from_sim no)
-				(at 19.05 118.11 0)
+				(at 20.32 119.38 0)
 				(size 6.35 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5339,7 +5344,7 @@
 			)
 			(table_cell "18.125V"
 				(exclude_from_sim no)
-				(at 25.4 118.11 0)
+				(at 26.67 119.38 0)
 				(size 10.16 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5356,7 +5361,7 @@
 			)
 			(table_cell "6.0A"
 				(exclude_from_sim no)
-				(at 35.56 118.11 0)
+				(at 36.83 119.38 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5373,7 +5378,7 @@
 			)
 			(table_cell "Max"
 				(exclude_from_sim no)
-				(at 19.05 120.65 0)
+				(at 20.32 121.92 0)
 				(size 6.35 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5390,7 +5395,7 @@
 			)
 			(table_cell "20.300V"
 				(exclude_from_sim no)
-				(at 25.4 120.65 0)
+				(at 26.67 121.92 0)
 				(size 10.16 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5407,7 +5412,7 @@
 			)
 			(table_cell "6.6A"
 				(exclude_from_sim no)
-				(at 35.56 120.65 0)
+				(at 36.83 121.92 0)
 				(size 7.62 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5421,6 +5426,710 @@
 					(justify left top)
 				)
 				(uuid "d362e5af-2d94-4392-b061-ab9c8e583d9d")
+			)
+		)
+	)
+	(table
+		(column_count 5)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 11.43 7.62 13.97 15.24 13.97)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54)
+		(uuid "6abf7b07-005d-45e1-a3bf-7475398de4e6")
+		(cells
+			(table_cell "HV Input"
+				(exclude_from_sim no)
+				(at 111.76 97.79 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "86198bd7-4a92-4c72-bd5e-466708022981")
+			)
+			(table_cell "Eff %"
+				(exclude_from_sim no)
+				(at 123.19 97.79 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c8ce0163-ae1f-4501-9cc9-23b8749637f1")
+			)
+			(table_cell "Input Power"
+				(exclude_from_sim no)
+				(at 130.81 97.79 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0dc34b16-a06a-45b7-86db-c0d155e7578c")
+			)
+			(table_cell "Input Current"
+				(exclude_from_sim no)
+				(at 144.78 97.79 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "9f45fac3-ce9a-45be-8935-7ca9f6355e06")
+			)
+			(table_cell "Power Loss"
+				(exclude_from_sim no)
+				(at 160.02 97.79 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d7ce43a1-8943-4e46-b557-7a9e6ed124f6")
+			)
+			(table_cell "80 V"
+				(exclude_from_sim no)
+				(at 111.76 100.33 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f03a32c7-a6cc-4008-a299-4fbe1704f354")
+			)
+			(table_cell "90.5%"
+				(exclude_from_sim no)
+				(at 123.19 100.33 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2cfc200d-d6dc-48fd-9ef8-843907e7c501")
+			)
+			(table_cell "66.30 W"
+				(exclude_from_sim no)
+				(at 130.81 100.33 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1fbe10fd-7a9b-4ae1-9ffc-0a1b60f30578")
+			)
+			(table_cell "829 mA"
+				(exclude_from_sim no)
+				(at 144.78 100.33 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "725ad3ad-767e-432b-80d4-f37671d1a7bd")
+			)
+			(table_cell "6.30 W"
+				(exclude_from_sim no)
+				(at 160.02 100.33 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "40e10abe-dc65-4203-a204-13f2af8380f1")
+			)
+			(table_cell "90 V"
+				(exclude_from_sim no)
+				(at 111.76 102.87 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "de03db2a-b8f9-4e82-8584-74d5194f5b91")
+			)
+			(table_cell "90.6%"
+				(exclude_from_sim no)
+				(at 123.19 102.87 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7bad89ba-f9d7-43d7-900c-79be6c69d0a7")
+			)
+			(table_cell "66.23 W"
+				(exclude_from_sim no)
+				(at 130.81 102.87 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "233e0e3f-90a4-4b19-bc7f-701bb3f3fa9f")
+			)
+			(table_cell "736 mA"
+				(exclude_from_sim no)
+				(at 144.78 102.87 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "769ae0bb-580f-4cc6-9563-5cbfca3cc5d6")
+			)
+			(table_cell "6.23 W"
+				(exclude_from_sim no)
+				(at 160.02 102.87 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "73555002-310f-4df3-82f8-ab78823bcad5")
+			)
+			(table_cell "100 V"
+				(exclude_from_sim no)
+				(at 111.76 105.41 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "89a744e3-94ce-40f2-82b2-46e4648af24e")
+			)
+			(table_cell "90.6%"
+				(exclude_from_sim no)
+				(at 123.19 105.41 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f987dbaa-dd11-4e78-94a4-b602ec8fd335")
+			)
+			(table_cell "66.23 W"
+				(exclude_from_sim no)
+				(at 130.81 105.41 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e83443e3-3584-48a7-8434-bf2aebae92d0")
+			)
+			(table_cell "662 mA"
+				(exclude_from_sim no)
+				(at 144.78 105.41 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e23f58d0-9359-4e39-9127-864ef439f46a")
+			)
+			(table_cell "6.23 W"
+				(exclude_from_sim no)
+				(at 160.02 105.41 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8ea2cab9-cd6d-4f0d-8900-7399ad3acfb8")
+			)
+			(table_cell "110 V"
+				(exclude_from_sim no)
+				(at 111.76 107.95 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2a000498-9e9e-4fff-801f-452d1be4f9b7")
+			)
+			(table_cell "90.7%"
+				(exclude_from_sim no)
+				(at 123.19 107.95 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "985b9b0b-9249-41fa-b42f-a4c36592297c")
+			)
+			(table_cell "66.15 W"
+				(exclude_from_sim no)
+				(at 130.81 107.95 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "177b8772-396e-4009-b243-70d66f1d3169")
+			)
+			(table_cell "601 mA"
+				(exclude_from_sim no)
+				(at 144.78 107.95 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "3e7b45e5-2d99-4b1a-9bc9-6fe54e85239c")
+			)
+			(table_cell "6.15 W"
+				(exclude_from_sim no)
+				(at 160.02 107.95 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b3804012-4138-4836-b6f8-01ebf4b218a8")
+			)
+			(table_cell "120 V"
+				(exclude_from_sim no)
+				(at 111.76 110.49 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "68ac8996-be44-49b3-8f30-a90417937bcb")
+			)
+			(table_cell "90.4%"
+				(exclude_from_sim no)
+				(at 123.19 110.49 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c6a12880-0ce2-462c-a545-9e7f26087fa4")
+			)
+			(table_cell "66.37 W"
+				(exclude_from_sim no)
+				(at 130.81 110.49 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "65078b0a-d09e-4137-858c-27d096b14193")
+			)
+			(table_cell "553 mA"
+				(exclude_from_sim no)
+				(at 144.78 110.49 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8ec0c7b9-926d-4e3c-b6c4-d39eb1ee0b65")
+			)
+			(table_cell "6.37 W"
+				(exclude_from_sim no)
+				(at 160.02 110.49 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "66a4f8af-b3fa-4b13-85ac-017984b79608")
+			)
+			(table_cell "130 V"
+				(exclude_from_sim no)
+				(at 111.76 113.03 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "805dc698-ecc0-474c-888b-dcfcede0fe28")
+			)
+			(table_cell "90.1%"
+				(exclude_from_sim no)
+				(at 123.19 113.03 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a7d57e0d-3d0b-4eeb-afef-209f6eeb30b5")
+			)
+			(table_cell "66.59 W"
+				(exclude_from_sim no)
+				(at 130.81 113.03 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8bdc1377-5849-451e-9c80-2203cf13f0e8")
+			)
+			(table_cell "512 mA"
+				(exclude_from_sim no)
+				(at 144.78 113.03 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "dd89c696-d030-4200-a6b0-959ad254ee9d")
+			)
+			(table_cell "6.59 W"
+				(exclude_from_sim no)
+				(at 160.02 113.03 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1c5b6005-5ae5-4b1b-bba5-a3616c0c5efc")
+			)
+			(table_cell "140 V"
+				(exclude_from_sim no)
+				(at 111.76 115.57 0)
+				(size 11.43 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4508d3bd-51f5-49b6-8beb-fde75275e171")
+			)
+			(table_cell "89.9%"
+				(exclude_from_sim no)
+				(at 123.19 115.57 0)
+				(size 7.62 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5eafe169-dd73-4eb2-b934-9c7b056c318f")
+			)
+			(table_cell "66.74 W"
+				(exclude_from_sim no)
+				(at 130.81 115.57 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6f8e5194-b9d0-400f-8529-d48828ec1240")
+			)
+			(table_cell "477 mA"
+				(exclude_from_sim no)
+				(at 144.78 115.57 0)
+				(size 15.24 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "74907dae-809b-4891-bc9f-7ca6cef05449")
+			)
+			(table_cell "6.74 W"
+				(exclude_from_sim no)
+				(at 160.02 115.57 0)
+				(size 13.97 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f32ff9f5-f5ca-4a98-bb86-a57804f498a0")
 			)
 		)
 	)
@@ -5444,19 +6153,9 @@
 		)
 		(uuid "8289c014-8f5d-4045-9829-619987274095")
 	)
-	(label "OUT+"
-		(at 255.27 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b93ceb84-0267-44a8-a73b-a4dbb0ec8ca0")
-	)
 	(hierarchical_label "HV_DCDC_TEMP"
 		(shape input)
-		(at 57.15 165.1 0)
+		(at 67.31 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5467,7 +6166,7 @@
 	)
 	(hierarchical_label "HV_OUT"
 		(shape output)
-		(at 196.85 128.27 0)
+		(at 196.85 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5500,7 +6199,7 @@
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 54.61 152.4 90)
+		(at 50.8 152.4 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5553,20 +6252,9 @@
 		)
 		(uuid "4af43d09-5ea8-430a-aef5-d3312b50235f")
 	)
-	(hierarchical_label "SENSE_I2C{SDA SCL}"
-		(shape bidirectional)
-		(at 231.14 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5592413c-d9e8-49ad-8649-f21ac573d306")
-	)
 	(hierarchical_label "HV_OUT"
 		(shape output)
-		(at 233.68 123.19 0)
+		(at 246.38 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5588,7 +6276,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
-		(at 54.61 175.26 270)
+		(at 50.8 175.26 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5596,17 +6284,6 @@
 			(justify right)
 		)
 		(uuid "6dac8321-1a1a-402a-942d-3e2c6249aae6")
-	)
-	(hierarchical_label "LV_GND"
-		(shape passive)
-		(at 255.27 139.7 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "723244df-ece2-4f7c-80c5-98547ee2c871")
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
@@ -5632,7 +6309,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
-		(at 233.68 139.7 270)
+		(at 246.38 140.97 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5640,6 +6317,17 @@
 			(justify right)
 		)
 		(uuid "ad6aa395-154f-46b8-bc28-713fa3b2b4d3")
+	)
+	(hierarchical_label "SENSE{I2C}"
+		(shape bidirectional)
+		(at 231.14 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb6a3edf-32b4-423b-8b5d-3c394064f4ea")
 	)
 	(hierarchical_label "HV_GND"
 		(shape passive)
@@ -5665,7 +6353,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 54.61 170.18 180)
+		(at 50.8 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5674,8 +6362,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "005907d7-a261-40ec-9a56-938cfde181f1")
-		(property "Reference" "C45"
-			(at 51.308 171.45 0)
+		(property "Reference" "C53"
+			(at 47.498 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5686,7 +6374,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 51.308 168.91 0)
+			(at 47.498 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5697,7 +6385,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 54.61 170.18 0)
+			(at 50.8 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5708,7 +6396,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 170.18 0)
+			(at 50.8 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +6407,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 54.61 170.18 0)
+			(at 50.8 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5730,7 +6418,7 @@
 			)
 		)
 		(property "LCSC P/N" "C14663"
-			(at 54.61 170.18 0)
+			(at 50.8 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +6429,117 @@
 			)
 		)
 		(property "P/N" "MLASH168SB7104KTNA01"
-			(at 54.61 170.18 0)
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 50.8 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 50.8 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +6558,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C45")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -5778,7 +6576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10977a79-7912-4d0c-8c4a-fcf2863291ae")
-		(property "Reference" "C47"
+		(property "Reference" "C57"
 			(at 140.97 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5833,6 +6631,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 137.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "468a3387-b9e0-4978-806a-ce801b7e9859")
 		)
@@ -5842,133 +6750,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 255.27 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "234a7e3b-69be-49e9-8954-00b0a6f17ee1")
-		(property "Reference" "R57"
-			(at 257.81 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 257.81 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 253.492 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "-- mixed values --"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-- mixed values --"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C31850"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assemble" "-- mixed values --"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "-- mixed values --"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "-- mixed values --"
-			(at 255.27 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73f083bb-eefe-4768-b975-b88498936bdd")
-		)
-		(pin "2"
-			(uuid "8da08cf0-7cd5-4a5f-af4a-8608fd998410")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R57")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -5986,7 +6768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eb8cd6d-d68e-4b44-82d7-f2e9b8b4d4ec")
-		(property "Reference" "TP19"
+		(property "Reference" "TP4"
 			(at 125.476 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,13 +6823,123 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b507bca-b302-4310-8911-fe761a82181d")
 		)
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "TP19")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -6055,7 +6947,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 233.68 135.89 90)
+		(at 246.38 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6065,8 +6957,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bc61951-b3c6-4f33-8780-7bab7d4fe590")
-		(property "Reference" "D13"
-			(at 237.49 136.2074 90)
+		(property "Reference" "D12"
+			(at 250.19 137.4774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6076,8 +6968,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "HV24V_LED"
-			(at 237.49 138.7474 90)
+		(property "Value" "HV_OUT_LED"
+			(at 250.19 140.0174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6088,7 +6980,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 233.68 135.89 0)
+			(at 246.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,7 +6991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 135.89 0)
+			(at 246.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6110,7 +7002,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 233.68 135.89 0)
+			(at 246.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,7 +7013,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 233.68 135.89 0)
+			(at 246.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6132,7 +7024,7 @@
 			)
 		)
 		(property "LCSC P/N" "C125103"
-			(at 233.68 135.89 90)
+			(at 246.38 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6143,7 +7035,117 @@
 			)
 		)
 		(property "P/N" "LTST-C193TBKT-5A"
-			(at 233.68 135.89 90)
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 246.38 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 246.38 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +7164,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "D13")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -6170,7 +7172,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 196.85 139.7 0)
+		(at 196.85 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6179,8 +7181,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "509ef6ba-264f-4f8e-bf32-3ff22393f184")
-		(property "Reference" "#PWR029"
-			(at 196.85 146.05 0)
+		(property "Reference" "#PWR018"
+			(at 196.85 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +7193,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 196.85 143.764 0)
+			(at 196.85 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6201,7 +7203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 139.7 0)
+			(at 196.85 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6212,7 +7214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 139.7 0)
+			(at 196.85 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6223,7 +7225,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 196.85 139.7 0)
+			(at 196.85 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6239,7 +7241,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "#PWR029")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6247,7 +7249,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 196.85 125.73 0)
+		(at 196.85 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6257,8 +7259,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51159fd3-146b-4a4c-b694-40f2ea7ee38a")
-		(property "Reference" "TP20"
-			(at 199.39 121.1579 0)
+		(property "Reference" "TP5"
+			(at 199.39 122.4279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6268,8 +7270,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "HV_24V_OUT"
-			(at 199.39 123.6979 0)
+		(property "Value" "HV_OUT"
+			(at 199.39 124.9679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6280,7 +7282,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm_LowProfile"
-			(at 201.93 125.73 0)
+			(at 201.93 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +7293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 125.73 0)
+			(at 201.93 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6302,7 +7304,117 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 196.85 125.73 0)
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 196.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 196.85 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6318,7 +7430,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "TP20")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -6326,7 +7438,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 54.61 158.75 0)
+		(at 50.8 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6335,8 +7447,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a7d1fec-8d82-47d4-8c29-b0f86e0bfadc")
-		(property "Reference" "R51"
-			(at 50.8 157.48 0)
+		(property "Reference" "R56"
+			(at 46.99 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6346,7 +7458,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 50.8 160.02 0)
+			(at 46.99 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6356,7 +7468,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 52.832 158.75 90)
+			(at 49.022 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6367,7 +7479,7 @@
 			)
 		)
 		(property "Datasheet" "-- mixed values --"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6378,7 +7490,7 @@
 			)
 		)
 		(property "Description" "-- mixed values --"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,7 +7501,7 @@
 			)
 		)
 		(property "LCSC P/N" "C25804"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +7512,7 @@
 			)
 		)
 		(property "Assemble" "-- mixed values --"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6411,7 +7523,7 @@
 			)
 		)
 		(property "Mouser Part Number" "-- mixed values --"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6422,7 +7534,117 @@
 			)
 		)
 		(property "P/N" "-- mixed values --"
-			(at 54.61 158.75 0)
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 50.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 50.8 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6441,7 +7663,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R51")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -6458,7 +7680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60b58004-2828-4cd6-b325-3c6494a74dae")
-		(property "Reference" "D51"
+		(property "Reference" "D11"
 			(at 46.228 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6535,6 +7757,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 52.07 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49c02425-bcaf-4304-bf43-d16af7bad20e")
 		)
@@ -6544,7 +7876,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "D51")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -6562,7 +7894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "725a8efa-25bb-40da-891a-0e2e7abb87f0")
-		(property "Reference" "U23"
+		(property "Reference" "U7"
 			(at 95.25 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,6 +7980,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 95.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "b7a63752-64b8-40eb-9eb6-b06181852465")
 		)
@@ -6678,7 +8120,207 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "U23")
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 63.5 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92c8f2af-2362-4c09-8dd4-1b4a5397ee2d")
+		(property "Reference" "TP24"
+			(at 66.04 157.9879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HV_DCDC_TEMP"
+			(at 66.04 160.5279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm_LowProfile"
+			(at 68.58 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-- mixed values --"
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "-- mixed values --"
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9bb2b67-0788-42ea-b620-763361dcdfb9")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
+					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -6695,7 +8337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a061cfac-7c61-4509-91f2-b821ae28e3ab")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR017"
 			(at 77.47 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6755,122 +8397,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 255.27 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac3ee5b1-4cc7-46b3-9dfb-f4275a944d96")
-		(property "Reference" "D14"
-			(at 259.08 136.2074 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "HV24V_LED"
-			(at 259.08 138.7474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C125103"
-			(at 255.27 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "LTST-C193TBKT-5A"
-			(at 255.27 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66ae1463-6b1f-4f0c-9b37-80c15cc40259")
-		)
-		(pin "2"
-			(uuid "5f9ee566-927c-49d5-8614-fb492039ebbf")
-		)
-		(instances
-			(project "PS-LVCarrier"
-				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "D14")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6878,7 +8405,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 196.85 138.43 0)
+		(at 196.85 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6888,8 +8415,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba6a746f-ae7a-41b4-a6d0-c4abe4b8c47c")
-		(property "Reference" "TP21"
-			(at 199.39 133.8579 0)
+		(property "Reference" "TP6"
+			(at 199.39 135.1279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6900,7 +8427,7 @@
 			)
 		)
 		(property "Value" "Earf"
-			(at 199.39 136.3979 0)
+			(at 199.39 137.6679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6911,7 +8438,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm_LowProfile"
-			(at 201.93 138.43 0)
+			(at 201.93 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6922,7 +8449,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 138.43 0)
+			(at 201.93 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6933,7 +8460,117 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 196.85 138.43 0)
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 196.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +8586,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "TP21")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -6967,7 +8604,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c04aa2fe-bfb7-4170-8806-5e02e91f534a")
-		(property "Reference" "C9"
+		(property "Reference" "C54"
 			(at 64.77 45.0849 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7022,6 +8659,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97739069-fd86-4eac-bf7e-2f0c65c45d42")
 		)
@@ -7031,7 +8778,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C9")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -7049,7 +8796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6d3433d-aa05-46a2-9ec7-58a2253c0d57")
-		(property "Reference" "R55"
+		(property "Reference" "R59"
 			(at 150.622 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7137,6 +8884,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 148.59 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e910127-33aa-4e93-9020-1b2b2b111e2b")
 		)
@@ -7146,7 +9003,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R55")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -7154,7 +9011,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 233.68 128.27 0)
+		(at 246.38 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7164,8 +9021,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc4bcad2-d040-4a1f-aa24-1dda820d5354")
-		(property "Reference" "R56"
-			(at 236.22 126.9999 0)
+		(property "Reference" "R60"
+			(at 248.92 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7176,7 +9033,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 236.22 129.5399 0)
+			(at 248.92 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7187,7 +9044,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 231.902 128.27 90)
+			(at 244.602 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7198,7 +9055,7 @@
 			)
 		)
 		(property "Datasheet" "-- mixed values --"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,7 +9066,7 @@
 			)
 		)
 		(property "Description" "-- mixed values --"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +9077,7 @@
 			)
 		)
 		(property "LCSC P/N" "C31850"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +9088,7 @@
 			)
 		)
 		(property "Assemble" "-- mixed values --"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +9099,7 @@
 			)
 		)
 		(property "Mouser Part Number" "-- mixed values --"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +9110,117 @@
 			)
 		)
 		(property "P/N" "-- mixed values --"
-			(at 233.68 128.27 0)
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7272,7 +9239,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R56")
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -7290,7 +9257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5de936b-0884-4c93-bbe3-4c58384fd37a")
-		(property "Reference" "R6"
+		(property "Reference" "R57"
 			(at 119.38 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,6 +9310,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 119.38 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "66547605-feaf-472d-83b5-d496dd3afcea")
 		)
@@ -7352,7 +9429,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R6")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -7370,7 +9447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef6fea49-3d50-48a3-9105-996bf805149e")
-		(property "Reference" "R54"
+		(property "Reference" "R58"
 			(at 144.78 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7445,6 +9522,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 144.78 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fe18eb10-6e88-4301-819c-f9e51266ed74")
 		)
@@ -7454,7 +9641,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "R54")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -7471,7 +9658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f71d7bbf-dff8-468f-b2ed-e318058724c5")
-		(property "Reference" "C49"
+		(property "Reference" "C55"
 			(at 117.856 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,6 +9735,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 124.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bbadb11d-1c03-4d57-ba13-8891a3447c61")
 		)
@@ -7557,7 +9854,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C49")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -7575,7 +9872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f92cf6b7-959f-4646-a8cb-5b7d83866df7")
-		(property "Reference" "C46"
+		(property "Reference" "C56"
 			(at 130.81 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,6 +9927,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0f38dd4-1d46-4605-878e-b89bb8aa7c86")
 		)
@@ -7639,7 +10046,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "C46")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -7658,7 +10065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdcc2f18-97c2-4797-b8be-8f1b8913257c")
-		(property "Reference" "U24"
+		(property "Reference" "U8"
 			(at 134.62 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7734,6 +10141,116 @@
 				)
 			)
 		)
+		(property "Availability" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 134.62 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "c3c15d5e-b728-48d0-b1f7-73d00ba24658")
 		)
@@ -7749,7 +10266,7 @@
 		(instances
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/4f26e4eb-a337-4f9d-865d-e2c0801c36ac/a57b6f22-cd56-4351-a5e4-2e9e02d85251"
-					(reference "U24")
+					(reference "U8")
 					(unit 1)
 				)
 			)
