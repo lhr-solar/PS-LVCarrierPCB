@@ -1710,6 +1710,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2438,7 +2590,7 @@
 		)
 		(uuid "cb51cf46-d62c-4ae0-9d6e-24180f38f04c")
 	)
-	(text "PDU BPS LVC OUT"
+	(text "PDU BMS LVC OUT"
 		(exclude_from_sim no)
 		(at 172.466 39.116 0)
 		(effects
@@ -2559,16 +2711,6 @@
 			(type default)
 		)
 		(uuid "016e6be9-35f2-494c-a786-3a9289744871")
-	)
-	(wire
-		(pts
-			(xy 245.11 142.24) (xy 278.13 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "063445fd-b631-4b4a-8da2-d373ec8adfc6")
 	)
 	(wire
 		(pts
@@ -2772,16 +2914,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 119.38) (xy 278.13 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2db36ff1-0830-4d4f-bd30-e5b0fb4f5b75")
-	)
-	(wire
-		(pts
 			(xy 257.81 128.27) (xy 255.27 128.27)
 		)
 		(stroke
@@ -2799,16 +2931,6 @@
 			(type default)
 		)
 		(uuid "304c70b3-b74a-4274-81b3-a6cb5cc6cc04")
-	)
-	(wire
-		(pts
-			(xy 240.03 138.43) (xy 245.11 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30a11926-fbd9-4629-ae9a-ee64eee31009")
 	)
 	(wire
 		(pts
@@ -2912,16 +3034,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 119.38) (xy 278.13 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46b18c6c-e697-4d06-be82-1db64a2b4f66")
-	)
-	(wire
-		(pts
 			(xy 198.12 129.54) (xy 203.2 129.54)
 		)
 		(stroke
@@ -2969,16 +3081,6 @@
 			(type default)
 		)
 		(uuid "500f0f1d-3222-46e6-8d79-b7a51ed728fc")
-	)
-	(wire
-		(pts
-			(xy 245.11 119.38) (xy 245.11 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51584904-9bfb-4222-81a7-c33e3fc04900")
 	)
 	(wire
 		(pts
@@ -3182,26 +3284,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 135.89) (xy 278.13 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81f397b7-2028-49a0-9a91-562e0ba455a2")
-	)
-	(wire
-		(pts
-			(xy 245.11 138.43) (xy 245.11 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "847e7741-8f1d-4099-a7a1-54766359eff5")
-	)
-	(wire
-		(pts
 			(xy 24.13 26.67) (xy 40.64 26.67)
 		)
 		(stroke
@@ -3232,6 +3314,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 78.74) (xy 40.64 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c963f2d-8404-4ace-bc7b-97af2f2df3de")
+	)
+	(wire
+		(pts
 			(xy 217.17 57.15) (xy 217.17 54.61)
 		)
 		(stroke
@@ -3249,6 +3341,16 @@
 			(type default)
 		)
 		(uuid "91e0a914-9c06-4b56-95a1-ee5cf26770ec")
+	)
+	(wire
+		(pts
+			(xy 270.51 135.89) (xy 273.05 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "922995eb-b724-412d-a8d0-aaa685c84576")
 	)
 	(wire
 		(pts
@@ -3392,7 +3494,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 78.74) (xy 40.64 78.74)
+			(xy 24.13 78.74) (xy 26.67 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3502,16 +3604,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 133.35) (xy 245.11 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfa7bdae-cdfa-4563-a673-dd3f7a674784")
-	)
-	(wire
-		(pts
 			(xy 236.22 49.53) (xy 222.25 49.53)
 		)
 		(stroke
@@ -3602,16 +3694,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 135.89) (xy 278.13 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce777b01-58f2-4e00-9422-156ef0cfe33d")
-	)
-	(wire
-		(pts
 			(xy 191.77 34.29) (xy 203.2 34.29)
 		)
 		(stroke
@@ -3659,6 +3741,16 @@
 			(type default)
 		)
 		(uuid "d19733ca-6f70-4640-b75d-ac29e33470ef")
+	)
+	(wire
+		(pts
+			(xy 270.51 130.81) (xy 273.05 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e19150-f217-46f8-b01f-0e0d136554fc")
 	)
 	(wire
 		(pts
@@ -3802,16 +3894,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 130.81) (xy 270.51 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7a1426a-fc48-48d0-8106-acbd3802399b")
-	)
-	(wire
-		(pts
 			(xy 240.03 147.32) (xy 243.84 147.32)
 		)
 		(stroke
@@ -3909,6 +3991,16 @@
 			(justify right bottom)
 		)
 		(uuid "2b382f62-c57b-4ff9-b998-5b269d6a7902")
+	)
+	(label "FAN_B_TACH"
+		(at 240.03 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36a40fe8-43c9-4fc8-a93b-6c5dc9c30428")
 	)
 	(label "SENSE{I2C}"
 		(at 193.04 31.75 0)
@@ -4150,6 +4242,16 @@
 		)
 		(uuid "ba025d16-bfeb-4437-b04b-58d832c0fd3d")
 	)
+	(label "FAN_A_TACH"
+		(at 273.05 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be2c8a85-4af7-4fa8-bc3b-1a6c235bf518")
+	)
 	(label "USB_D+"
 		(at 193.04 93.98 180)
 		(effects
@@ -4199,6 +4301,16 @@
 			(justify right bottom)
 		)
 		(uuid "d5952360-0d49-4f92-97ef-a98a8d71109c")
+	)
+	(label "FAN_B_TACH"
+		(at 273.05 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8704128-3585-401d-997f-5ba8957c5609")
 	)
 	(label "{HSS}"
 		(at 107.95 130.81 0)
@@ -4290,6 +4402,16 @@
 		)
 		(uuid "f56fd4b7-0137-4de3-b52f-25da2d8b9ac2")
 	)
+	(label "FAN_A_TACH"
+		(at 240.03 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa9162c8-c416-4c0d-b603-4f86478d6d69")
+	)
 	(label "{HV_IN_SNS}"
 		(at 121.92 91.44 180)
 		(effects
@@ -4341,7 +4463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 19.05 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4429,7 +4551,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "XT60PB-F"
 			(at 19.05 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5697,7 +5819,7 @@
 				)
 			)
 		)
-		(property "Value" "BPS_12V"
+		(property "Value" "BMS_12V"
 			(at 208.026 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6892,6 +7014,85 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 30.48 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b82d9b2-ab29-4699-9730-0e75607f08ef")
+		(property "Reference" "F7"
+			(at 30.48 74.168 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HV_FUSE (TBD)"
+			(at 30.48 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LHRS_Power:HV-Fuse"
+			(at 30.48 80.518 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 30.48 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ba60f71a-8765-4488-a5be-fc4cf1fc5188")
+		)
+		(pin "1"
+			(uuid "61880e21-9aa8-4da0-93ab-688048349308")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e"
+					(reference "F7")
 					(unit 1)
 				)
 			)
@@ -8543,7 +8744,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LV_GND" passive
+		(pin "LV_EN_GND" passive
 			(at 109.22 40.64 180)
 			(uuid "407f387d-7edf-4f19-8282-5c8c39b63eee")
 			(effects
@@ -8679,7 +8880,7 @@
 				(justify left)
 			)
 		)
-		(pin "3.3V" input
+		(pin "3V3" input
 			(at 153.67 22.86 180)
 			(uuid "2f6c3aab-09a8-4afc-b8b6-628192064d3f")
 			(effects
@@ -8699,7 +8900,7 @@
 				(justify left)
 			)
 		)
-		(pin "BPS_IN" output
+		(pin "BMS_IN" output
 			(at 191.77 41.91 0)
 			(uuid "72121877-5b11-43a0-a26c-9cc71290e853")
 			(effects
@@ -8709,7 +8910,7 @@
 				(justify right)
 			)
 		)
-		(pin "PDU_IN" output
+		(pin "PDU_OUT" output
 			(at 191.77 54.61 0)
 			(uuid "523c8423-50b0-4426-b3b4-0f0fd200161a")
 			(effects
@@ -8921,7 +9122,7 @@
 				(justify left)
 			)
 		)
-		(pin "3.3V" input
+		(pin "3V3" input
 			(at 40.64 68.58 180)
 			(uuid "8f747330-e17b-4b9d-91e8-10ac16a6052e")
 			(effects
@@ -9418,7 +9619,7 @@
 				(justify left)
 			)
 		)
-		(pin "3.3V" input
+		(pin "3V3" input
 			(at 40.64 24.13 180)
 			(uuid "457c2954-54df-41ac-9be8-120281f5a07d")
 			(effects
@@ -9555,7 +9756,7 @@
 				(justify left top)
 			)
 		)
-		(pin "3.3v" input
+		(pin "3V3" input
 			(at 224.79 88.9 180)
 			(uuid "fcdb11d5-55e4-4c46-86b0-042e166fe898")
 			(effects
@@ -9701,7 +9902,7 @@
 				(justify left)
 			)
 		)
-		(pin "3.3V" input
+		(pin "3V3" input
 			(at 203.2 127 180)
 			(uuid "cb40d599-fa23-43be-aa2c-df428f86163d")
 			(effects

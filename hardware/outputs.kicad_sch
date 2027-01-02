@@ -808,7 +808,7 @@
 		)
 		(uuid "f522b957-e3dd-4fda-92f8-735df339e163")
 	)
-	(text "To BPS"
+	(text "To BMS"
 		(exclude_from_sim no)
 		(at 207.518 112.776 0)
 		(effects
@@ -831,7 +831,7 @@
 	)
 	(text "To PDU"
 		(exclude_from_sim no)
-		(at 207.518 65.278 0)
+		(at 234.188 65.278 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -873,16 +873,10 @@
 		(uuid "2de7f207-1546-4053-b8fb-48c8b16c8df8")
 	)
 	(junction
-		(at 187.96 69.85)
+		(at 214.63 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ee1c941-3a13-404f-9ad1-48e7c05bbbf0")
-	)
-	(junction
-		(at 149.86 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8891d09e-594d-4c21-9d25-3a91778c8f03")
 	)
 	(junction
 		(at 187.96 116.84)
@@ -896,6 +890,18 @@
 		(color 0 0 0 0)
 		(uuid "c79fc2e1-41d5-43d8-a54a-c4837f2bf8ed")
 	)
+	(junction
+		(at 149.86 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9d08682-b2e4-400d-9be5-13f8ae954bf3")
+	)
+	(junction
+		(at 191.77 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee1bdee3-f485-4fc0-9f4d-7096f6daee37")
+	)
 	(wire
 		(pts
 			(xy 87.63 80.01) (xy 87.63 78.74)
@@ -908,7 +914,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 86.36) (xy 187.96 87.63)
+			(xy 214.63 86.36) (xy 214.63 87.63)
 		)
 		(stroke
 			(width 0)
@@ -918,7 +924,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 69.85) (xy 209.55 69.85)
+			(xy 214.63 69.85) (xy 236.22 69.85)
 		)
 		(stroke
 			(width 0)
@@ -975,6 +981,26 @@
 			(type default)
 		)
 		(uuid "53634a10-2e84-4ca1-a4c6-6957e5e1960c")
+	)
+	(wire
+		(pts
+			(xy 95.25 116.84) (xy 104.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58282d0a-f205-415b-868a-569e7c23d347")
+	)
+	(wire
+		(pts
+			(xy 191.77 69.85) (xy 191.77 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5851d176-001a-41c4-9782-13a7ace12c42")
 	)
 	(wire
 		(pts
@@ -1038,6 +1064,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 116.84) (xy 133.35 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7814a36c-aa59-4178-bcdb-7385dd715b55")
+	)
+	(wire
+		(pts
 			(xy 166.37 127) (xy 168.91 127)
 		)
 		(stroke
@@ -1055,16 +1091,6 @@
 			(type default)
 		)
 		(uuid "88b46953-6781-49c0-9d38-7dca8cd8b1d5")
-	)
-	(wire
-		(pts
-			(xy 129.54 116.84) (xy 133.35 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93023ed2-7e3c-4178-b486-a8bbdf40a59a")
 	)
 	(bus
 		(pts
@@ -1088,6 +1114,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 69.85) (xy 198.12 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7872db1-90ec-488d-a5f5-f68e537934d2")
+	)
+	(wire
+		(pts
 			(xy 187.96 116.84) (xy 187.96 118.11)
 		)
 		(stroke
@@ -1098,7 +1134,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 69.85) (xy 187.96 69.85)
+			(xy 205.74 69.85) (xy 214.63 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1188,7 +1224,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 69.85) (xy 171.45 69.85)
+			(xy 149.86 69.85) (xy 191.77 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1238,7 +1274,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 69.85) (xy 187.96 71.12)
+			(xy 214.63 69.85) (xy 214.63 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1246,16 +1282,25 @@
 		)
 		(uuid "e80d7b8d-f1a0-408e-82b2-0e05da95967d")
 	)
-	(hierarchical_label "PDU_IN"
-		(shape output)
-		(at 129.54 116.84 180)
+	(label "BMS_IN"
+		(at 191.77 72.39 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "094c3437-9ef5-4e18-9e23-9a807c65bdb2")
+		(uuid "815bd099-43ef-469b-ab1a-e858f90d3f8f")
+	)
+	(label "BMS_IN"
+		(at 95.25 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bcfe0aa0-78e2-4472-b531-3d25394d9c5a")
 	)
 	(hierarchical_label "LV_OUT_SENSE_INT"
 		(shape output)
@@ -1268,7 +1313,7 @@
 		)
 		(uuid "09a76708-4b02-47ff-af75-26ab36fe032a")
 	)
-	(hierarchical_label "3.3V"
+	(hierarchical_label "3V3"
 		(shape input)
 		(at 87.63 78.74 90)
 		(effects
@@ -1279,9 +1324,9 @@
 		)
 		(uuid "0d66d339-bd5e-4da7-9dbf-7f19477122cf")
 	)
-	(hierarchical_label "PDU_IN"
+	(hierarchical_label "PDU_OUT"
 		(shape output)
-		(at 209.55 69.85 0)
+		(at 236.22 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1347,7 +1392,7 @@
 	)
 	(hierarchical_label "LV_GND"
 		(shape passive)
-		(at 187.96 87.63 270)
+		(at 214.63 87.63 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1389,7 +1434,7 @@
 		)
 		(uuid "a898665f-6993-4964-af83-27d9a98dcd1e")
 	)
-	(hierarchical_label "BPS_IN"
+	(hierarchical_label "BMS_IN"
 		(shape output)
 		(at 209.55 116.84 0)
 		(effects
@@ -1433,7 +1478,7 @@
 		)
 		(uuid "faf8457a-1ba4-49ab-8904-a6d3fd814220")
 	)
-	(hierarchical_label "3.3V"
+	(hierarchical_label "3V3"
 		(shape input)
 		(at 87.63 64.77 90)
 		(effects
@@ -1446,7 +1491,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 187.96 69.85 0)
+		(at 214.63 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1457,7 +1502,7 @@
 		(fields_autoplaced yes)
 		(uuid "2063f512-83c0-4ed3-b29c-707200b1730a")
 		(property "Reference" "TP8"
-			(at 190.5 65.2779 0)
+			(at 217.17 65.2779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1467,8 +1512,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PDU_IN_TP"
-			(at 190.5 67.8179 0)
+		(property "Value" "PDU_OUT_TP"
+			(at 217.17 67.8179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1479,7 +1524,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm_LowProfile"
-			(at 193.04 69.85 0)
+			(at 219.71 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1490,7 +1535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 69.85 0)
+			(at 219.71 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1501,7 +1546,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1512,7 +1557,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1523,7 +1568,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1534,7 +1579,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1545,7 +1590,7 @@
 			)
 		)
 		(property "KiLib_Generator" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1556,7 +1601,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1567,7 +1612,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1578,7 +1623,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1589,7 +1634,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1600,7 +1645,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1611,7 +1656,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 187.96 69.85 0)
+			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2543,7 +2588,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 175.26 69.85 90)
+		(at 201.93 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2554,7 +2599,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d033b3d-079b-4cdc-b302-ebdc8b4d132c")
 		(property "Reference" "F5"
-			(at 175.26 63.5 90)
+			(at 201.93 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2563,8 +2608,8 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
-			(at 175.26 66.04 90)
+		(property "Value" "PDU_FUSE (TBD)"
+			(at 201.93 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2574,7 +2619,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Power:Fuse-3557-2"
-			(at 175.26 71.628 90)
+			(at 201.93 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2585,7 +2630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 69.85 0)
+			(at 201.93 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2596,7 +2641,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 175.26 69.85 0)
+			(at 201.93 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2607,7 +2652,7 @@
 			)
 		)
 		(property "LCSC P/N" "C352820"
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2618,7 +2663,7 @@
 			)
 		)
 		(property "P/N" "3557-2"
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +2674,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +2685,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2651,7 +2696,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2662,7 +2707,7 @@
 			)
 		)
 		(property "KiLib_Generator" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2673,7 +2718,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2684,7 +2729,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2695,7 +2740,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2706,7 +2751,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,7 +2762,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2728,7 +2773,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 175.26 69.85 90)
+			(at 201.93 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,6 +2793,218 @@
 			(project "PS-LVCarrier"
 				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/10a2a81d-fff8-4091-b6ef-9685e4bd9514"
 					(reference "F5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 107.95 116.84 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "419a0d16-87db-4f7d-8547-175ebc62d404")
+		(property "Reference" "F8"
+			(at 107.95 118.872 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BMS_FUSE (TBD)"
+			(at 107.95 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LHRS_Power:Fuse-3557-2"
+			(at 107.95 115.062 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 107.95 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C352820"
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "3557-2"
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Availability" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Check_prices" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 107.95 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0b1507b-42b1-4b05-a2b7-dc83f5e592a9")
+		)
+		(pin "2"
+			(uuid "fe4edec9-2a06-415b-bf6e-13ce49e38e56")
+		)
+		(instances
+			(project "PS-LVCarrier"
+				(path "/9bab2d9d-20f3-40ef-8545-e1299efec47e/10a2a81d-fff8-4091-b6ef-9685e4bd9514"
+					(reference "F8")
 					(unit 1)
 				)
 			)
@@ -2776,7 +3033,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BPS_IN_TP"
+		(property "Value" "BMS_IN_TP"
 			(at 190.5 114.8079 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2976,7 +3233,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BPS_IN_LED"
+		(property "Value" "BMS_IN_LED"
 			(at 191.77 132.3974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3180,7 +3437,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 82.55 90)
+		(at 214.63 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3191,7 +3448,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e52f7ce-042a-4df6-b2b7-1f59f9b4bdf9")
 		(property "Reference" "D21"
-			(at 191.77 82.8674 90)
+			(at 218.44 82.8674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3201,8 +3458,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PDU_IN_LED"
-			(at 191.77 85.4074 90)
+		(property "Value" "PDU_OUT_LED"
+			(at 218.44 85.4074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3213,7 +3470,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 187.96 82.55 0)
+			(at 214.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3224,7 +3481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 82.55 0)
+			(at 214.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3235,7 +3492,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 82.55 0)
+			(at 214.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3246,7 +3503,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 187.96 82.55 0)
+			(at 214.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3257,7 +3514,7 @@
 			)
 		)
 		(property "LCSC P/N" "C125103"
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3268,7 +3525,7 @@
 			)
 		)
 		(property "P/N" "LTST-C193TBKT-5A"
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3279,7 +3536,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3290,7 +3547,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3301,7 +3558,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3312,7 +3569,7 @@
 			)
 		)
 		(property "KiLib_Generator" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3323,7 +3580,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3334,7 +3591,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3345,7 +3602,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3356,7 +3613,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3367,7 +3624,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3378,7 +3635,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 187.96 82.55 90)
+			(at 214.63 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3650,7 +3907,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "LVC_FUSE (TBD)"
 			(at 156.21 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4067,7 +4324,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 187.96 74.93 0)
+		(at 214.63 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4078,7 +4335,7 @@
 		(fields_autoplaced yes)
 		(uuid "d311930e-62ee-4b37-b13f-a6c4056d4e35")
 		(property "Reference" "R91"
-			(at 190.5 73.6599 0)
+			(at 217.17 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4089,7 +4346,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 190.5 76.1999 0)
+			(at 217.17 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4100,7 +4357,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 186.182 74.93 90)
+			(at 212.852 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4368,7 @@
 			)
 		)
 		(property "Datasheet" "-- mixed values --"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4122,7 +4379,7 @@
 			)
 		)
 		(property "Description" "-- mixed values --"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4133,7 +4390,7 @@
 			)
 		)
 		(property "LCSC P/N" "C31850"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4144,7 +4401,7 @@
 			)
 		)
 		(property "Assemble" "-- mixed values --"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4155,7 +4412,7 @@
 			)
 		)
 		(property "Mouser Part Number" "-- mixed values --"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4166,7 +4423,7 @@
 			)
 		)
 		(property "P/N" "-- mixed values --"
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4177,7 +4434,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4445,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4456,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4210,7 +4467,7 @@
 			)
 		)
 		(property "KiLib_Generator" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4221,7 +4478,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,7 +4489,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4500,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +4511,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4522,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,7 +4533,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 187.96 74.93 0)
+			(at 214.63 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4505,7 +4762,7 @@
 				(justify right)
 			)
 		)
-		(pin "3.3V" input
+		(pin "3V3" input
 			(at 90.17 66.04 180)
 			(uuid "838769b1-3c06-4079-8ffc-df9c426691ba")
 			(effects
@@ -4515,7 +4772,7 @@
 				(justify left)
 			)
 		)
-		(pin "{SENSE_I2C}" bidirectional
+		(pin "SENSE{I2C}" bidirectional
 			(at 124.46 74.93 0)
 			(uuid "c383ba4b-e386-46a1-9f02-4637ad5a3c3b")
 			(effects
